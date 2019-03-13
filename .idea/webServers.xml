@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="2509d1c4-b670-47da-af99-58c08219b886" name="SparePartsManagement." url="http://sparepartsmanagement.in">
+        <fileTransfer host="sparepartsmanagement.in" port="35213" rootFolder="/public_html" accessType="SFTP">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" />
+          </advancedOptions>
+          <option name="port" value="35213" />
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

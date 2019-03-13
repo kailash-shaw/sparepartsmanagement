@@ -1,0 +1,9 @@
+.footer-area::after {
+    background-color: rgba(255,255,255, 0.1);
+}
+.header-area .is-sticky .alazea-main-menu{
+    opacity: 0.8;
+}
+.header-area .top-header-area .top-header-content .top-header-meta a i{
+    color:#FFFFFF;
+}

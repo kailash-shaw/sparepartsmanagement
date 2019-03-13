@@ -1,0 +1,1886 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="b3a30c1d-8495-411f-9b4b-446ddaafa966" name="Default" comment="">
+      <change afterPath="$PROJECT_DIR$/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.htaccess" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/kailash.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inventory.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/laravel-plugin.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/saveactions_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/symfony2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/webServers.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Category.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Console/Kernel.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Exceptions/Handler.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Helpers/helpers.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Helpers/rawData.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/Auth/ForgotPasswordController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/Auth/LoginController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/Auth/RegisterController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/Auth/ResetPasswordController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/Auth/VerificationController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/CategoryController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/DashboardController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/DemoController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/LoginController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Controllers/SubCategoryController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Kernel.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/Authenticate.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/CheckForMaintenanceMode.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/EncryptCookies.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/RedirectIfAuthenticated.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/TrimStrings.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/TrustProxies.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Http/Middleware/VerifyCsrfToken.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Providers/AppServiceProvider.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Providers/AuthServiceProvider.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Providers/BroadcastServiceProvider.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Providers/EventServiceProvider.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/Providers/RouteServiceProvider.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/SubCategory.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/User.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/artisan" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bootstrap/app.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bootstrap/cache/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/composer.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/app.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/auth.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/broadcasting.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/cache.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/database.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/filesystems.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/hashing.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/logging.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/mail.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/queue.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/services.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/session.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/view.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/factories/UserFactory.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/migrations/2014_10_12_000000_create_users_table.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/migrations/2014_10_12_100000_create_password_resets_table.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/migrations/2018_12_22_150532_create_categories_table.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/migrations/2018_12_25_154036_create_sub_categories_table.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/seeds/DatabaseSeeder.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phpunit.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/app.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/custom.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/fontastic.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/grasp_mobile_progress_circle-1.0.0.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.blue.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.default.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.green.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.pink.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.red.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.sea.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/css/style.violet.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/data/addresses.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/data/countries.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/fonts/dashboard.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/fonts/dashboard.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/fonts/dashboard.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/fonts/dashboard.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/icons-reference/fonts/dashboard.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/icons-reference/fonts/dashboard.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/icons-reference/fonts/dashboard.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/icons-reference/fonts/dashboard.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/icons-reference/icons-reference.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/icons-reference/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-0.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-10.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-11.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/avatar-9.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-close.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-blue.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-default.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-green.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-pink.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-red.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-sea.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker-violet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/map-marker.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/mockup7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/multiselect-switch.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/photos/img_avatar1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/photos/img_avatar2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/photos/paul-morris-116514-unsplash.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/img/template-mac.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/index.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/js/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/js/charts-custom.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/js/charts-home.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/js/front.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/js/grasp_mobile_progress_circle-1.0.0.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/robots.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/bg-images/1598454256-30-Dec-2018-11-34-44-11.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/circle-images/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/circle-images/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/circle-images/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/circle-images/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/circle-images/5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/testimonial-img/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/testimonial-img/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/spare-parts-management/testimonial-img/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/svg/403.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/svg/404.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/svg/500.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/svg/503.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/1bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/animate.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/classy-nav.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/custom.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/elegant-icon.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/font-awesome.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/magnific-popup.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/owl.carousel.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/css/timeline.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/ElegantIcons.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/ElegantIcons.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/ElegantIcons.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/ElegantIcons.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/FontAwesome.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/classy.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/classy.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/classy.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/classy.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/fontawesome-webfont.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/fontawesome-webfont.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/fontawesome-webfont.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/fontawesome-webfont.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/fonts/fontawesome-webfont.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/bg-images/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/bg-images/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/bg-images/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/bg-images/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/bg-images/5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/bg-images/6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/slider-img/1.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/slider-img/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/slider-img/2.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/slider-img/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/slider-img/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/img/slider-img/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/js/active.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/js/bootstrap/bootstrap.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/js/bootstrap/popper.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/js/jquery/jquery-2.2.4.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/js/plugins/plugins.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/js/random-text.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/scss/_fonts.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/scss/_mixin.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/scss/_responsive.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/scss/_theme_color.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/scss/style.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/theme/style.css.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/DataTable/datatables.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/DataTable/datatables.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/css/bootstrap-grid.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/css/bootstrap-grid.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/css/bootstrap-reboot.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/css/bootstrap-reboot.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/css/bootstrap.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/css/bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/js/bootstrap.bundle.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/js/bootstrap.bundle.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/js/bootstrap.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/bootstrap/js/bootstrap.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/chart.js/Chart.bundle.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/chart.js/Chart.bundle.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/chart.js/Chart.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/chart.js/Chart.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/CHANGES.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/adapters/jquery.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/ckeditor.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/contents.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/index1.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/_translationstatus.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/af.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/az.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/bg.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/bn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/bs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/cs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/cy.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/da.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/de-ch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/de.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/el.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/en-au.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/en-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/en-gb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/en.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/eo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/es-mx.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/es.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/et.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/eu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/fa.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/fi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/fo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/fr-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/gl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/gu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/he.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/hi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/hr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/hu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/id.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/is.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/it.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ja.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ka.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/km.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ko.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ku.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/lt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/lv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/mk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/mn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ms.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/nb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/nl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/no.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/oc.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/pl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/pt-br.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/pt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ro.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ru.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/si.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/sk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/sl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/sq.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/sr-latn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/sr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/sv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/th.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/tr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/tt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/ug.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/uk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/vi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/zh-cn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/lang/zh.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/a11yhelp.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/_translationstatus.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/af.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/az.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/bg.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/cs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/cy.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/da.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/de-ch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/de.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/el.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/en-au.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/en-gb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/en.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/eo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/es-mx.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/es.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/et.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/eu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/fa.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/fi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/fo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/fr-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/gl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/gu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/he.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/hi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/hr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/hu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/id.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/it.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ja.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/km.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ko.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ku.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/lt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/lv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/mk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/mn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/nb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/nl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/no.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/oc.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/pl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/pt-br.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/pt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ro.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ru.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/si.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/sk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/sl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/sq.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/sr-latn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/sr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/sv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/th.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/tr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/tt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/ug.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/uk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/vi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/zh-cn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/a11yhelp/dialogs/lang/zh.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/about/dialogs/about.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/about/dialogs/hidpi/logo_ckeditor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/about/dialogs/logo_ckeditor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/clipboard/dialogs/paste.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/icons/bgcolor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/icons/hidpi/bgcolor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/icons/hidpi/textcolor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/icons/textcolor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/af.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/az.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/bg.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/bn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/bs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/cs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/cy.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/da.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/de-ch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/de.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/el.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/en-au.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/en-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/en-gb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/en.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/eo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/es-mx.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/es.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/et.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/eu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/fa.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/fi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/fo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/fr-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/gl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/gu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/he.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/hi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/hr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/hu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/id.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/is.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/it.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ja.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ka.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/km.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ko.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ku.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/lt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/lv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/mk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/mn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ms.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/nb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/nl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/no.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/oc.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/pl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/pt-br.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/pt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ro.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ru.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/si.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/sk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/sl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/sq.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/sr-latn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/sr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/sv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/th.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/tr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/tt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/ug.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/uk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/vi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/zh-cn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/lang/zh.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colorbutton/plugin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colordialog/dialogs/colordialog.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/colordialog/dialogs/colordialog.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/copyformatting/cursors/cursor-disabled.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/copyformatting/cursors/cursor.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/copyformatting/styles/copyformatting.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/css/cssanim.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/css/prefixfree.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/css/cssanim.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/css/prefixfree.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/cssanim_1.5.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/dialogs/css3animation.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/dialogs/cssaddanim.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/dialogs/cssaddanim.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/dialogs/cssanim.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/dialogs/cssanim.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/icons/cssanim.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/images/add.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/images/del.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/images/edit.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/images/highlight.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/images/lamp.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/lang/en.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/lang/fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/parseCSS3AnimationShorthand.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/parseCSS3AnimationShorthand.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/cssanim/plugin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialog/dialogDefinition.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialogadvtab/plugin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialogs/css3animation.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialogs/cssaddanim.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialogs/cssaddanim.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialogs/cssanim.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/dialogs/cssanim.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/div/dialogs/div.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/find/dialogs/find.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/flash/dialogs/flash.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/flash/images/placeholder.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/button.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/checkbox.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/form.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/hiddenfield.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/radio.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/select.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/textarea.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/dialogs/textfield.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/forms/images/hiddenfield.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/icons.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/icons/cssanim.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/icons_hidpi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/iframe/dialogs/iframe.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/iframe/images/placeholder.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/image/dialogs/image.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/image/images/noimage.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/images/add.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/images/del.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/images/edit.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/images/highlight.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/images/lamp.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/lang/en.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/lang/fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/link/dialogs/anchor.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/link/dialogs/link.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/link/images/anchor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/link/images/hidpi/anchor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/liststyle/dialogs/liststyle.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/magicline/images/hidpi/icon-rtl.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/magicline/images/hidpi/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/magicline/images/icon-rtl.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/magicline/images/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/niftyimages/icons/niftyimages.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/niftyimages/plugin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/pagebreak/images/pagebreak.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/parseCSS3AnimationShorthand.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/parseCSS3AnimationShorthand.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/pastefromword/filter/default.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/plugin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/preview/preview.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/scayt/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/scayt/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/scayt/dialogs/dialog.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/scayt/dialogs/options.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/scayt/dialogs/toolbar.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/scayt/skins/moono-lisa/scayt.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_address.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_blockquote.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_div.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_h1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_h2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_h3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_h4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_h5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_h6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_p.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/showblocks/images/block_pre.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/dialogs/smiley.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/angel_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/angel_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/angry_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/angry_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/broken_heart.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/broken_heart.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/confused_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/confused_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/cry_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/cry_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/devil_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/devil_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/embaressed_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/embarrassed_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/embarrassed_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/envelope.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/envelope.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/heart.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/heart.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/kiss.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/kiss.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/lightbulb.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/lightbulb.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/omg_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/omg_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/regular_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/regular_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/sad_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/sad_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/shades_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/shades_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/teeth_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/teeth_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/thumbs_down.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/thumbs_down.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/thumbs_up.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/thumbs_up.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/tongue_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/tongue_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/tounge_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/whatchutalkingabout_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/whatchutalkingabout_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/wink_smile.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/smiley/images/wink_smile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/_translationstatus.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/af.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/az.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/bg.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/cs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/cy.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/da.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/de-ch.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/de.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/el.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/en-au.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/en-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/en-gb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/en.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/eo.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/es-mx.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/es.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/et.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/eu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/fa.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/fi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/fr-ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/gl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/he.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/hr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/hu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/id.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/it.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ja.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/km.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ko.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ku.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/lt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/lv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/nb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/nl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/no.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/oc.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/pl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/pt-br.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/pt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ro.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ru.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/si.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/sk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/sl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/sq.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/sv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/th.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/tr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/tt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/ug.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/uk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/vi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/zh-cn.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/lang/zh.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/specialchar/dialogs/specialchar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/table/dialogs/table.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/tableresize/dev/tableresize.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/tableresize/plugin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/tableresize/samples/tableresize.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/tableselection/styles/tableselection.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/tabletools/dialogs/tableCell.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/templates/dialogs/templates.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/templates/dialogs/templates.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/templates/templates/default.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/templates/templates/images/template1.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/templates/templates/images/template2.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/templates/templates/images/template3.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/widget/images/handle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/dialogs/ciframe.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/dialogs/tmpFrameset.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/dialogs/wsc.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/dialogs/wsc.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/dialogs/wsc_ie.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/plugins/wsc/skins/moono-lisa/wsc.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/css/samples.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/img/github-top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/img/header-bg.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/img/header-separator.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/img/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/img/logo.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/img/navigation-tip.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/js/customCkeditor.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/js/sf.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/ajax.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/api.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/appendto.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/assets/inlineall/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/assets/outputxhtml/outputxhtml.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/assets/posteddata.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/assets/sample.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/assets/uilanguages/languages.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/datafiltering.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/dialog/assets/my_dialog.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/dialog/dialog.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/divreplace.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/enterkey/enterkey.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/htmlwriter/assets/outputforflash/outputforflash.fla" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/htmlwriter/assets/outputforflash/outputforflash.swf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/htmlwriter/assets/outputforflash/swfobject.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/htmlwriter/outputforflash.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/htmlwriter/outputhtml.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/inlineall.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/inlinebycode.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/inlinetextarea.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/jquery.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/magicline/magicline.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/readonly.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/replacebyclass.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/replacebycode.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/sample.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/sample.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/sample_posteddata.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/tabindex.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/toolbar/toolbar.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/uicolor.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/uilanguages.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/wysiwygarea/fullpage.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/old/xhtmlstyle.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/css/fontello.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/font/LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/font/config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/font/fontello.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/font/fontello.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/font/fontello.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/font/fontello.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/js/abstracttoolbarmodifier.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/js/fulltoolbareditor.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/js/toolbarmodifier.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/js/toolbartextmodifier.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/codemirror.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/codemirror.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/javascript.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/neo.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/show-hint.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/samples/toolbarconfigurator/lib/codemirror/show-hint.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/dialog.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/dialog_ie.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/dialog_ie8.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/dialog_iequirks.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/editor.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/editor_gecko.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/editor_ie.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/editor_ie8.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/editor_iequirks.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/icons.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/icons_hidpi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/arrow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/close.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/hidpi/close.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/hidpi/lock-open.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/hidpi/lock.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/hidpi/refresh.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/lock-open.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/lock.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/refresh.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/images/spinner.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/moono-lisa/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/dialog.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/editor.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/icons.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/icons_hidpi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/arrow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/close.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/hidpi/close.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/hidpi/lock-open.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/hidpi/lock.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/hidpi/refresh.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/lock-open.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/lock.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/images/refresh.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/skins/office2013/skin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/ck-editor/styles.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/HELP-US-OUT.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/css/font-awesome.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/css/font-awesome.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/fonts/FontAwesome.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/fonts/fontawesome-webfont.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/fonts/fontawesome-webfont.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/fonts/fontawesome-webfont.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/fonts/fontawesome-webfont.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/font-awesome/fonts/fontawesome-webfont.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/additional-methods.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/jquery.validate.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/jquery.validate.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_az.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_bg.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_bn_BD.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ca.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_cs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_da.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_de.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_el.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_es.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_es_AR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_es_PE.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_et.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_eu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_fa.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_fi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_fr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ge.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_gl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_he.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_hr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_hu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_hy_AM.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_id.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_is.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_it.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ja.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ka.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_kk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ko.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_lt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_lv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_mk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_my.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_nl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_no.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_pl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_pt_BR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_pt_PT.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ro.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ru.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_sd.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_si.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_sk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_sl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_sr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_sr_lat.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_sv.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_th.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_tj.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_tr.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_uk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_ur.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_vi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_zh.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/messages_zh_TW.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/methods_de.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/methods_es_CL.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/methods_fi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/methods_nl.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery-validation/localization/methods_pt.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery.cookie/MIT-LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery.cookie/component.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery.cookie/cookie.jquery.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery.cookie/jquery.cookie.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery/core.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery/jquery.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery/jquery.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery/jquery.slim.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/jquery/jquery.slim.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.concat.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/malihu-custom-scrollbar-plugin/mCSB_buttons.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/esm/popper-utils.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/esm/popper-utils.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/esm/popper.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/esm/popper.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/popper-utils.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/popper-utils.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/popper.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/popper.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/umd/popper-utils.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/umd/popper-utils.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/umd/popper.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/popper.js/umd/popper.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/css/bootstrap-select.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/css/bootstrap-select.css.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/css/bootstrap-select.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/bootstrap-select.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/bootstrap-select.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ar_AR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ar_AR.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-bg_BG.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-bg_BG.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-cro_CRO.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-cro_CRO.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-cs_CZ.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-cs_CZ.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-da_DK.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-da_DK.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-de_DE.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-de_DE.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-en_US.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-en_US.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-es_CL.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-es_CL.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-es_ES.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-es_ES.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-et_EE.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-eu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-eu.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-fa_IR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-fa_IR.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-fi_FI.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-fi_FI.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-fr_FR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-fr_FR.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-hu_HU.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-hu_HU.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-id_ID.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-id_ID.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-it_IT.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-it_IT.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ko_KR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ko_KR.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-lt_LT.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-lt_LT.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-nb_NO.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-nb_NO.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-nl_NL.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-nl_NL.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-pl_PL.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-pl_PL.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-pt_BR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-pt_BR.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-pt_PT.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-pt_PT.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ro_RO.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ro_RO.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ru_RU.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ru_RU.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-sk_SK.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-sk_SK.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-sl_SI.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-sl_SI.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-sv_SE.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-sv_SE.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-tr_TR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-tr_TR.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ua_UA.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-ua_UA.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-zh_CN.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-zh_CN.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-zh_TW.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/js/i18n/defaults-zh_TW.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/vendor/select-picker/test.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/web.config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/bootstrap.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/components/ExampleComponent.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/lang/en/auth.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/lang/en/pagination.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/lang/en/passwords.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/lang/en/validation.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/sass/_variables.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/sass/app.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/category/category.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/category/list.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/dashboard.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/forms.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/sub-category/index1.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/sub-category/list.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/admin/sub-category/sub-category.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/auth/forget-password.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/auth/login.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/auth/register.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/charts.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/client/calculation.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/client/dashboard.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/client/slides.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/credits.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/forms.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/forms.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/index.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/indexing.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/error-msg.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/footer-css.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/footer-js.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/footer.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/global-css.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/global-js.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/header-css.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/header-js.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/index.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/left-menu.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/meta.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/right-menu.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/layout/top-menu.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/license.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/readme.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/tables.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/blog.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/cart.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/checkout.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/contact.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/1bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/animate.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/classy-nav.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/elegant-icon.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/font-awesome.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/magnific-popup.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/css/owl.carousel.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/ElegantIcons.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/ElegantIcons.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/ElegantIcons.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/ElegantIcons.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/FontAwesome.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/classy.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/classy.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/classy.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/classy.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/fontawesome-webfont.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/fontawesome-webfont.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/fontawesome-webfont.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/fontawesome-webfont.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/fonts/fontawesome-webfont.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-images/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-images/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-images/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-images/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-images/5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-images/6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/10.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/11.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/12.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/13.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/14.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/15.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/16.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/17.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/18.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/19.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/20.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/21.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/22.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/23.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/24.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/25.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/26.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/27.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/28.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/29.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/30.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/31.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/32.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/33.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/34.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/35.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/36.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/37.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/38.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/39.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/40.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/41.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/42.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/43.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/44.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/45.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/46.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/47.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/48.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/49.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/9.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/cool-facts.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/subscribe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/team1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/team2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/team3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/bg-img/team4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/circle-images/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/circle-images/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/circle-images/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/circle-images/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/circle-images/5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/b1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/b2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/b3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/b4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/cf1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/cf2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/cf3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/cf4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/leaf.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/pot.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/s1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/s2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/core-img/s3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/slider-img/1.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/slider-img/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/slider-img/2.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/slider-img/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/slider-img/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/img/slider-img/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/index.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/js/active.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/js/bootstrap/bootstrap.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/js/bootstrap/popper.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/js/jquery/jquery-2.2.4.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/js/plugins/plugins.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/portfolio.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/scss/_fonts.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/scss/_mixin.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/scss/_responsive.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/scss/_theme_color.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/scss/style.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/shop-details.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/shop.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/single-portfolio.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/single-post.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/theme/style.css.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/uploadFile.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/views/welcome.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routes/api.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routes/channels.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routes/console.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routes/web.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/app/public/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/framework/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/framework/cache/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/framework/cache/data/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/framework/sessions/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/framework/testing/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/framework/views/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/storage/logs/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/CreatesApplication.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/Feature/ExampleTest.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/TestCase.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/Unit/ExampleTest.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/webpack.mix.js" afterDir="false" />
+    </list>
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" doNotAsk="true" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/composer.json</pharConfigPath>
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_DATA_SOURCES" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+    <option name="HIDDEN_KINDS">
+      <set />
+    </option>
+    <expand />
+    <select />
+  </component>
+  <component name="FavoritesManager">
+    <favorites_list name="inventory" />
+  </component>
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
+      <file leaf-file-name=".gitignore" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/.gitignore">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="105">
+              <caret line="5" lean-forward="true" selection-start-line="5" selection-end-line="5" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="readme.txt" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/resources/views/readme.txt">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="168">
+              <caret line="20" column="11" selection-start-line="20" selection-start-column="11" selection-end-line="20" selection-end-column="11" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>call us</find>
+      <find>bootstrapcdn</find>
+      <find>NEW ARRIVALS</find>
+      <find>GET IN TOUCH</find>
+      <find>ABOUT US</find>
+      <find>Quality Products</find>
+      <find>fa fa-angle-up</find>
+      <find>fa-angle-up</find>
+      <find>505</find>
+      <find>505```</find>
+      <find>owlCarousel</find>
+      <find>OUR SERVICES</find>
+      <find>Step One</find>
+      <find>51/a</find>
+      <find>products</find>
+      <find>get in</find>
+      <find>send massage</find>
+      <find>contact u</find>
+      <find>form</find>
+      <find>iframe</find>
+      <find>alt=&quot;&quot;</find>
+      <find>itemprop</find>
+      <find>leaf</find>
+      <find>category_name</find>
+      <find>$optimal_sum_total</find>
+      <find>inventory_carring_cost</find>
+      <find>one</find>
+      <find>subtitle</find>
+      <find>.timeline &gt; li:nth-child(even) .timeline-image</find>
+      <find>$opt_prob_array</find>
+    </findStrings>
+    <replaceStrings>
+      <replace>return view('auth.</replace>
+      <replace>alt=&quot;sparepartsmanagement.in&quot;</replace>
+    </replaceStrings>
+    <dirStrings>
+      <dir>D:\xampp\htdocs\inventory</dir>
+      <dir>D:\xampp\htdocs\inventory\resources\views\theme</dir>
+      <dir>D:\xampp\htdocs\inventory\resources\views\theme\img\curcle-images</dir>
+      <dir>D:\xampp\htdocs\inventory\resources\views</dir>
+    </dirStrings>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/resources/views/layout/error-msg.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/login.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/auth/login.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/auth/register.blade.php" />
+        <option value="$PROJECT_DIR$/app/Http/Controllers/dashboardController.php" />
+        <option value="$PROJECT_DIR$/app/Http/Controllers/LoginController.php" />
+        <option value="$PROJECT_DIR$/resources/views/auth/forget-password.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/left-menu.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/index.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/footer-js.blade.php" />
+        <option value="$PROJECT_DIR$/app/subCategory.php" />
+        <option value="$PROJECT_DIR$/database/migrations/2018_12_22_150532_create_categories_table.php" />
+        <option value="$PROJECT_DIR$/public/vendor/ck-editor/samples/js/sample.js" />
+        <option value="$PROJECT_DIR$/public/vendor/ck-editor/samples/js/customeCkeditor.js" />
+        <option value="$PROJECT_DIR$/resources/views/uploadFile.html" />
+        <option value="$PROJECT_DIR$/public/css/custom_file_upload.css" />
+        <option value="$PROJECT_DIR$/app/Http/Middleware/Authenticate.php" />
+        <option value="$PROJECT_DIR$/resources/views/admin/category/category.blade.php" />
+        <option value="$PROJECT_DIR$/database/migrations/2018_12_25_154036_create_sub_categories_table.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/header-css.blade.php" />
+        <option value="$PROJECT_DIR$/public/css/style.blue.css" />
+        <option value="$PROJECT_DIR$/composer.json" />
+        <option value="$PROJECT_DIR$/app/Category.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/footer.blade.php" />
+        <option value="$PROJECT_DIR$/app/SubCategory.php" />
+        <option value="$PROJECT_DIR$/app/Http/Controllers/DashboardController.php" />
+        <option value="$PROJECT_DIR$/app/Helpers/rawData.php" />
+        <option value="$PROJECT_DIR$/resources/views/admin/category/list.blade.php" />
+        <option value="$PROJECT_DIR$/app/Http/Controllers/CategoryController.php" />
+        <option value="$PROJECT_DIR$/resources/views/admin/sub-category/list.blade.php" />
+        <option value="$PROJECT_DIR$/public/vendor/ck-editor/samples/js/customCkeditor.js" />
+        <option value="$PROJECT_DIR$/resources/views/theme/index.html" />
+        <option value="$PROJECT_DIR$/public/js/random-text.js" />
+        <option value="$PROJECT_DIR$/app/Http/Controllers/SubCategoryController.php" />
+        <option value="$PROJECT_DIR$/resources/views/admin/sub-category/sub-category.blade.php" />
+        <option value="$PROJECT_DIR$/public/theme/css/custom.css" />
+        <option value="$PROJECT_DIR$/public/css/custom.css" />
+        <option value="$PROJECT_DIR$/resources/views/client/slides.blade.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/top-menu.blade.php" />
+        <option value="$PROJECT_DIR$/config/app.php" />
+        <option value="$PROJECT_DIR$/resources/views/layout/meta.blade.php" />
+        <option value="$PROJECT_DIR$/.htaccess" />
+        <option value="$PROJECT_DIR$/resources/views/theme/index.blade.php" />
+        <option value="$PROJECT_DIR$/public/theme/css/timeline.css" />
+        <option value="$PROJECT_DIR$/app/Helpers/helpers.php" />
+        <option value="$PROJECT_DIR$/routes/web.php" />
+        <option value="$PROJECT_DIR$/app/Http/Controllers/DemoController.php" />
+        <option value="$PROJECT_DIR$/resources/views/client/calculation.blade.php" />
+        <option value="$PROJECT_DIR$/public/theme/css/classy-nav.css" />
+        <option value="$PROJECT_DIR$/.gitignore" />
+        <option value="$PROJECT_DIR$/resources/views/readme.txt" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER">
+    <package-json value="$PROJECT_DIR$/package.json" />
+  </component>
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="NodePackageJsonFileManager">
+    <packageJsonPaths>
+      <path value="$PROJECT_DIR$/package.json" />
+    </packageJsonPaths>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration">
+    <include_path>
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/vendor/symfony/debug" />
+      <path value="$PROJECT_DIR$/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-php72" />
+      <path value="$PROJECT_DIR$/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/vendor/symfony/contracts" />
+      <path value="$PROJECT_DIR$/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/vendor/symfony/css-selector" />
+      <path value="$PROJECT_DIR$/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/vendor/symfony/translation" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/vendor/composer" />
+      <path value="$PROJECT_DIR$/vendor/doctrine/instantiator" />
+      <path value="$PROJECT_DIR$/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/vendor/hamcrest/hamcrest-php" />
+      <path value="$PROJECT_DIR$/vendor/lcobucci/jwt" />
+      <path value="$PROJECT_DIR$/vendor/php-http/guzzle6-adapter" />
+      <path value="$PROJECT_DIR$/vendor/php-http/httplug" />
+      <path value="$PROJECT_DIR$/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/vendor/php-http/promise" />
+      <path value="$PROJECT_DIR$/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/vendor/fideloper/proxy" />
+      <path value="$PROJECT_DIR$/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/vendor/paragonie/random_compat" />
+      <path value="$PROJECT_DIR$/vendor/psr/simple-cache" />
+      <path value="$PROJECT_DIR$/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/vendor/psy/psysh" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/global-state" />
+      <path value="$PROJECT_DIR$/vendor/filp/whoops" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/vendor/opis/closure" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/resource-operations" />
+      <path value="$PROJECT_DIR$/vendor/nexmo/client" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/code-unit-reverse-lookup" />
+      <path value="$PROJECT_DIR$/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/vendor/erusev/parsedown" />
+      <path value="$PROJECT_DIR$/vendor/webmozart/assert" />
+      <path value="$PROJECT_DIR$/vendor/league/flysystem" />
+      <path value="$PROJECT_DIR$/vendor/beyondcode/laravel-dump-server" />
+      <path value="$PROJECT_DIR$/vendor/fzaninotto/faker" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/guzzle" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/promises" />
+      <path value="$PROJECT_DIR$/vendor/nunomaduro/collision" />
+      <path value="$PROJECT_DIR$/vendor/swiftmailer/swiftmailer" />
+      <path value="$PROJECT_DIR$/vendor/tijsverkoyen/css-to-inline-styles" />
+      <path value="$PROJECT_DIR$/vendor/dragonmantank/cron-expression" />
+      <path value="$PROJECT_DIR$/vendor/jakub-onderka/php-console-highlighter" />
+      <path value="$PROJECT_DIR$/vendor/nesbot/carbon" />
+      <path value="$PROJECT_DIR$/vendor/jakub-onderka/php-console-color" />
+      <path value="$PROJECT_DIR$/vendor/phpdocumentor/reflection-docblock" />
+      <path value="$PROJECT_DIR$/vendor/phpdocumentor/type-resolver" />
+      <path value="$PROJECT_DIR$/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/vendor/phpdocumentor/reflection-common" />
+      <path value="$PROJECT_DIR$/vendor/vlucas/phpdotenv" />
+      <path value="$PROJECT_DIR$/vendor/dnoegel/php-xdg-base-dir" />
+      <path value="$PROJECT_DIR$/vendor/egulias/email-validator" />
+      <path value="$PROJECT_DIR$/vendor/laravel/tinker" />
+      <path value="$PROJECT_DIR$/vendor/laravel/framework" />
+      <path value="$PROJECT_DIR$/vendor/laravel/nexmo-notification-channel" />
+      <path value="$PROJECT_DIR$/vendor/laravel/slack-notification-channel" />
+      <path value="$PROJECT_DIR$/vendor/mockery/mockery" />
+      <path value="$PROJECT_DIR$/vendor/zendframework/zend-diactoros" />
+      <path value="$PROJECT_DIR$/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/vendor/phpspec/prophecy" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-token-stream" />
+    </include_path>
+  </component>
+  <component name="ProjectFrameBounds" extendedState="6">
+    <option name="x" value="200" />
+    <option name="y" value="145" />
+    <option name="width" value="1358" />
+    <option name="height" value="691" />
+  </component>
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectView">
+    <navigator proportions="" version="1">
+      <autoscrollFromSource ProjectPane="true" />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="Helpers" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="Http" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="app" type="462c0819:PsiDirectoryNode" />
+              <item name="Http" type="462c0819:PsiDirectoryNode" />
+              <item name="Controllers" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="public" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="public" type="462c0819:PsiDirectoryNode" />
+              <item name="theme" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="public" type="462c0819:PsiDirectoryNode" />
+              <item name="theme" type="462c0819:PsiDirectoryNode" />
+              <item name="css" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="resources" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="resources" type="462c0819:PsiDirectoryNode" />
+              <item name="views" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="resources" type="462c0819:PsiDirectoryNode" />
+              <item name="views" type="462c0819:PsiDirectoryNode" />
+              <item name="admin" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="resources" type="462c0819:PsiDirectoryNode" />
+              <item name="views" type="462c0819:PsiDirectoryNode" />
+              <item name="admin" type="462c0819:PsiDirectoryNode" />
+              <item name="sub-category" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="resources" type="462c0819:PsiDirectoryNode" />
+              <item name="views" type="462c0819:PsiDirectoryNode" />
+              <item name="client" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="resources" type="462c0819:PsiDirectoryNode" />
+              <item name="views" type="462c0819:PsiDirectoryNode" />
+              <item name="layout" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="inventory" type="b2602c69:ProjectViewProjectNode" />
+              <item name="inventory" type="462c0819:PsiDirectoryNode" />
+              <item name="routes" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="SearchEverywhereHistoryKey" value="&#9;FILE&#9;file://D:/xampp/htdocs/inventory/public/theme/css/classy-nav.css&#10;timeline.css&#9;FILE&#9;file://D:/xampp/htdocs/inventory/public/theme/css/timeline.css&#10;style.blue.css&#9;FILE&#9;file://D:/xampp/htdocs/inventory/public/css/style.blue.css&#10;custom.css&#9;FILE&#9;file://D:/xampp/htdocs/inventory/public/css/custom.css&#10;footer&#9;FILE&#9;file://D:/xampp/htdocs/inventory/resources/views/layout/footer-js.blade.php&#10;meta&#9;FILE&#9;file://D:/xampp/htdocs/inventory/resources/views/layout/meta.blade.php" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="settings.editor.selected.configurable" value="editor.preferences.fonts.default" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\xampp\htdocs\inventory\resources\views\client" />
+      <recent name="D:\xampp\htdocs\inventory\public\theme\img\testionial-img" />
+      <recent name="D:\xampp\htdocs\inventory\resources\views\theme" />
+      <recent name="D:\xampp\htdocs\inventory\app\Helpers" />
+      <recent name="D:\xampp\htdocs\inventory\public\css" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\xampp\htdocs\inventory\public\theme\js" />
+      <recent name="D:\xampp\htdocs\inventory\public\theme\css" />
+      <recent name="D:\xampp\htdocs\inventory\resources\views\admin\sub-category" />
+      <recent name="D:\xampp\htdocs\inventory\resources\views" />
+      <recent name="D:\xampp\htdocs\inventory\resources\views\users" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b3a30c1d-8495-411f-9b4b-446ddaafa966" name="Default" comment="" />
+      <created>1545371816603</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1545371816603</updated>
+      <workItem from="1545371890849" duration="474000" />
+      <workItem from="1545383082736" duration="563000" />
+      <workItem from="1545409319365" duration="6859000" />
+      <workItem from="1545463643045" duration="2115000" />
+      <workItem from="1545471449691" duration="36394000" />
+      <workItem from="1545548615923" duration="3123000" />
+      <workItem from="1545552529840" duration="1392000" />
+      <workItem from="1545582263536" duration="12133000" />
+      <workItem from="1545739400007" duration="188000" />
+      <workItem from="1545739922998" duration="15288000" />
+      <workItem from="1545840716689" duration="10492000" />
+      <workItem from="1545879309528" duration="2170000" />
+      <workItem from="1546053395742" duration="68000" />
+      <workItem from="1546091349572" duration="17533000" />
+      <workItem from="1546112570254" duration="187000" />
+      <workItem from="1546144460672" duration="4482000" />
+      <workItem from="1546154605384" duration="25271000" />
+      <workItem from="1546276808206" duration="5747000" />
+      <workItem from="1546362141264" duration="6246000" />
+      <workItem from="1546447120700" duration="6582000" />
+      <workItem from="1546658325583" duration="1861000" />
+      <workItem from="1546705853645" duration="9634000" />
+      <workItem from="1546766514229" duration="367000" />
+      <workItem from="1546778971886" duration="12670000" />
+      <workItem from="1546915534621" duration="1426000" />
+      <workItem from="1547049165821" duration="10406000" />
+      <workItem from="1547139045619" duration="1718000" />
+      <workItem from="1547222743012" duration="10624000" />
+      <workItem from="1547377622163" duration="7654000" />
+      <workItem from="1547489110175" duration="7409000" />
+      <workItem from="1547573263897" duration="6253000" />
+      <workItem from="1547745469139" duration="7783000" />
+      <workItem from="1547780254304" duration="3131000" />
+      <workItem from="1547827412601" duration="5412000" />
+      <workItem from="1547993038693" duration="309000" />
+      <workItem from="1547993392176" duration="274000" />
+      <workItem from="1547993701232" duration="896000" />
+      <workItem from="1547994636454" duration="3108000" />
+      <workItem from="1547998859296" duration="1567000" />
+      <workItem from="1548264499631" duration="6675000" />
+      <workItem from="1548381511831" duration="598000" />
+      <workItem from="1549205387231" duration="4068000" />
+      <workItem from="1549335544231" duration="1182000" />
+      <workItem from="1549552893641" duration="3868000" />
+      <workItem from="1549641102527" duration="308000" />
+      <workItem from="1551715904103" duration="3111000" />
+      <workItem from="1551970011462" duration="8163000" />
+      <workItem from="1551978555584" duration="372000" />
+      <workItem from="1552137195929" duration="19418000" />
+      <workItem from="1552228840407" duration="1088000" />
+      <workItem from="1552503364539" duration="1457000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TimeTrackingManager">
+    <option name="totallyTimeSpent" value="300117000" />
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-8" y="-8" width="1382" height="744" extended-state="6" />
+    <editor active="true" />
+    <layout>
+      <window_info anchor="bottom" id="TODO" order="6" />
+      <window_info anchor="bottom" id="Event Log" order="7" side_tool="true" />
+      <window_info anchor="bottom" id="Database Changes" order="8" show_stripe_button="false" />
+      <window_info anchor="bottom" x="153" y="302" width="1060" height="123" id="File Transfer" order="12" type="FLOATING" weight="0.20032573" />
+      <window_info anchor="bottom" id="Version Control" order="10" />
+      <window_info anchor="bottom" id="Run" order="2" />
+      <window_info id="npm" order="2" side_tool="true" />
+      <window_info anchor="bottom" x="165" y="340" width="1036" height="48" id="Terminal" order="13" visible="true" weight="0.4473684" />
+      <window_info active="true" content_ui="combo" x="549" y="60" width="268" height="608" id="Project" order="0" sideWeight="0.49342105" visible="true" weight="0.22960725" />
+      <window_info anchor="bottom" id="Docker" order="11" show_stripe_button="false" />
+      <window_info anchor="right" id="Database" order="3" weight="0.32980332" />
+      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
+      <window_info id="Favorites" order="3" sideWeight="0.5065789" side_tool="true" weight="0.22960725" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.24962178" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="right" id="Commander" internal_type="SLIDING" order="0" type="SLIDING" weight="0.4" />
+      <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
+      <window_info anchor="bottom" id="Command Line Tools Console" order="9" weight="0.32894737" />
+      <window_info anchor="bottom" id="Message" order="0" />
+      <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
+      <window_info anchor="bottom" id="Find" order="1" />
+    </layout>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/40.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/41.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/42.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/43.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/44.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/45.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/46.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/47.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/48.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/49.jpg" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/cool-facts.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/subscribe.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/team1.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/team2.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/team3.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/bg-img/team4.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/core-img/b2.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/core-img/b3.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/core-img/cf1.png" />
+    <entry file="file://$PROJECT_DIR$/resources/views/theme/index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="465">
+          <caret line="536" column="96" lean-forward="true" selection-start-line="536" selection-start-column="60" selection-end-line="536" selection-end-column="96" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/theme/img/core-img/cf2.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/js/random-text.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="729">
+          <caret line="58" lean-forward="true" selection-start-line="58" selection-end-line="58" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/theme/img/core-img/cf3.png" />
+    <entry file="file://$PROJECT_DIR$/public/theme/img/core-img/s3.png" />
+    <entry file="file://$PROJECT_DIR$/resources/views/auth/login.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="51">
+          <caret line="3" column="21" lean-forward="true" selection-start-line="3" selection-start-column="21" selection-end-line="3" selection-end-column="21" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/layout/header-js.blade.php">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/theme/css/custom.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="153">
+          <caret line="9" lean-forward="true" selection-start-line="9" selection-end-line="9" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/client/slides.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="119">
+          <caret line="7" column="16" selection-start-line="7" selection-start-column="16" selection-end-line="7" selection-end-column="16" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/layout/top-menu.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="272">
+          <caret line="37" column="80" selection-start-line="37" selection-start-column="80" selection-end-line="37" selection-end-column="80" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/admin/category/category.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="527">
+          <caret line="160" column="46" lean-forward="true" selection-start-line="160" selection-start-column="46" selection-end-line="160" selection-end-column="46" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/Http/Controllers/SubCategoryController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="357">
+          <caret line="78" column="48" lean-forward="true" selection-start-line="78" selection-start-column="12" selection-end-line="78" selection-end-column="48" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/config/app.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="272">
+          <caret line="70" lean-forward="true" selection-start-line="70" selection-end-line="70" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/layout/meta.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="21">
+          <caret line="16" selection-start-line="16" selection-end-line="16" selection-end-column="71" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/index.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-66">
+          <caret line="2" column="8" selection-start-line="2" selection-start-column="8" selection-end-line="2" selection-end-column="8" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.htaccess">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="231">
+          <caret line="11" column="14" selection-start-line="11" selection-start-column="14" selection-end-line="11" selection-end-column="14" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/css/app.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-31950" />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/theme/css/timeline.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="471">
+          <caret line="240" column="5" selection-start-line="240" selection-start-column="5" selection-end-line="240" selection-end-column="5" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/css/custom.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="21">
+          <caret line="9" column="20" selection-start-line="9" selection-start-column="20" selection-end-line="9" selection-end-column="20" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/theme/index.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="21">
+          <caret line="133" column="49" selection-start-line="133" selection-start-column="49" selection-end-line="133" selection-end-column="58" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/client/dashboard.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="273">
+          <caret line="13" column="18" lean-forward="true" selection-start-line="13" selection-start-column="18" selection-end-line="13" selection-end-column="18" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/admin/sub-category/sub-category.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-651">
+          <caret line="43" column="42" lean-forward="true" selection-end-line="168" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/Helpers/rawData.php">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/admin/sub-category/list.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="295">
+          <caret line="96" column="8" selection-start-line="96" selection-start-column="8" selection-end-line="136" selection-end-column="11" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/layout/index.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="395">
+          <caret line="29" column="17" lean-forward="true" selection-start-line="29" selection-start-column="8" selection-end-line="29" selection-end-column="17" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/Helpers/helpers.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="326">
+          <caret line="84" column="56" lean-forward="true" selection-start-line="84" selection-start-column="26" selection-end-line="84" selection-end-column="56" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/client/calculation.blade.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="21">
+          <caret line="203" column="65" selection-start-line="203" selection-start-column="65" selection-end-line="203" selection-end-column="65" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/app/Http/Controllers/DemoController.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="21">
+          <caret line="165" column="55" selection-start-line="165" selection-start-column="38" selection-end-line="165" selection-end-column="55" />
+          <folding>
+            <element signature="e#40#57#0#PHP" expanded="true" />
+            <element signature="e#134#788#0#PHP" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/public/theme/css/classy-nav.css">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="381">
+          <caret line="837" column="21" selection-start-line="837" selection-start-column="21" selection-end-line="837" selection-end-column="21" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/routes/web.php">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="777">
+          <caret line="37" column="7" selection-start-line="37" selection-start-column="7" selection-end-line="37" selection-end-column="7" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.gitignore">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="105">
+          <caret line="5" lean-forward="true" selection-start-line="5" selection-end-line="5" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/resources/views/readme.txt">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="168">
+          <caret line="20" column="11" selection-start-line="20" selection-start-column="11" selection-end-line="20" selection-end-column="11" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+  <component name="masterDetails">
+    <states>
+      <state key="ScopeChooserConfigurable.UI">
+        <settings>
+          <splitter-proportions>
+            <option name="proportions">
+              <list>
+                <option value="0.2" />
+              </list>
+            </option>
+          </splitter-proportions>
+        </settings>
+      </state>
+    </states>
+  </component>
+</project>
