@@ -313,8 +313,34 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                     </div>
                 </div>
             </section>
+
+            <hr>
+            @if(Session()->has('probability_failures'))
+
+                {{--{{dd(Session()->get('probability_failures') )}}--}}
+                <h1>Probability Failures</h1>
+                <table class="table">
+                    <thead class="thead-light">
+                    <tr>
+                        <th>Number of failurs</th>
+                        <th>Probability</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    {{--{{ pr(Session()->get('optimal_sum_array'),0)}}--}}
+
+                    @foreach(Session()->get('probability_failures') as $key=>$value)
+                        <tr>
+                            <td>{{$key}}</td>
+                            <td>{{$value}}</td>
+                        </tr>
+                    @endforeach
+                    </tbody>
+                </table>
+            @endif
+            <hr>
             @if(Session()->has('optimal_sum_array'))
-                <p>Inventory carrying cost</p>
+                <h1> Inventory Carrying cost by probability failures</h1>
                 <table class="table">
                     <thead class="thead-light">
                     <tr>
@@ -333,13 +359,12 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                     @endforeach
                     </tbody>
                 </table>
-
-
-
             @endif
+
+            <hr>
             @if(Session()->has('grand_total_arr'))
 
-                <p>Cost of failure + Inventory carrying cost</p>
+                <h1>Cost of failure + Inventory carrying cost</h1>
                 <table class="table">
                     <thead class="thead-light">
                     <tr>

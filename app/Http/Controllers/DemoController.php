@@ -170,6 +170,7 @@ class DemoController extends Controller
                 'total_spare_in_stock' => $total_spare_in_stock,
 
                 'inventory_carrying_cost_rate' => $inventory_carrying_cost_rate,
+                'probability_failures' => $probability,
                 'optimal_sum_array' => $optimal_sum_array,
                 'grand_total_arr' => $grand_total_arr
             ]);
