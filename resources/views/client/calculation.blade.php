@@ -156,11 +156,12 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
                                                             <input id="spare_part_cost"
                                                                    type="number"
-                                                                   min="0"
+                                                                   min="1"
                                                                    name="spare_part_cost"
                                                                    class="input-material"
                                                                    required
                                                                    data-msg-required="Please enter spare part cost."
+                                                                   data-msg-min="Please provide spare parts cost."
                                                                    value="{{ $spare_part_cost?$spare_part_cost:0 }}"
                                                             >
                                                             <label for="spare_part_cost" class="label-material">spare
@@ -183,11 +184,12 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
                                                             <input id="stock_out_cost"
                                                                    type="number"
-                                                                   min="0"
+                                                                   min="1"
                                                                    name="stock_out_cost"
                                                                    class="input-material"
                                                                    required
                                                                    data-msg-required="Please enter stock out cost."
+                                                                   data-msg-min="Please provide stock out cost."
                                                                    value="{{ $stock_out_cost?$stock_out_cost:0 }}"
                                                             >
                                                             <label for="stock_out_cost" class="label-material">stock out

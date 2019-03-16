@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="b3a30c1d-8495-411f-9b4b-446ddaafa966" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/DemoController.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Http/Controllers/DemoController.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/resources/views/client/calculation.blade.php" beforeDir="false" afterPath="$PROJECT_DIR$/resources/views/client/calculation.blade.php" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -36,11 +34,11 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file leaf-file-name=".gitignore" pinned="false" current-in-tab="true">
+      <file leaf-file-name=".gitignore" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/.gitignore">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="105">
-              <caret line="5" column="5" selection-start-line="5" selection-start-column="5" selection-end-line="5" selection-end-column="5" />
+              <caret line="5" lean-forward="true" selection-start-line="5" selection-end-line="5" />
             </state>
           </provider>
         </entry>
@@ -57,8 +55,8 @@
       <file leaf-file-name="DemoController.php" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/app/Http/Controllers/DemoController.php">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="165">
-              <caret line="69" column="42" selection-start-line="69" selection-start-column="22" selection-end-line="69" selection-end-column="42" />
+            <state relative-caret-position="3282">
+              <caret line="190" column="43" selection-start-line="190" selection-start-column="27" selection-end-line="190" selection-end-column="43" />
               <folding>
                 <element signature="e#40#57#0#PHP" expanded="true" />
                 <element signature="e#134#788#0#PHP" />
@@ -67,11 +65,11 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="calculation.blade.php" pinned="false" current-in-tab="false">
+      <file leaf-file-name="calculation.blade.php" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/resources/views/client/calculation.blade.php">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="132">
-              <caret line="371" column="46" selection-start-line="371" selection-start-column="46" selection-end-line="371" selection-end-column="46" />
+            <state relative-caret-position="201">
+              <caret line="194" column="82" lean-forward="true" selection-start-line="194" selection-start-column="82" selection-end-line="194" selection-end-column="82" />
             </state>
           </provider>
         </entry>
@@ -177,8 +175,8 @@
         <option value="$PROJECT_DIR$/public/theme/css/classy-nav.css" />
         <option value="$PROJECT_DIR$/resources/views/readme.txt" />
         <option value="$PROJECT_DIR$/app/Http/Controllers/DemoController.php" />
-        <option value="$PROJECT_DIR$/resources/views/client/calculation.blade.php" />
         <option value="$PROJECT_DIR$/.gitignore" />
+        <option value="$PROJECT_DIR$/resources/views/client/calculation.blade.php" />
       </list>
     </option>
   </component>
@@ -476,12 +474,12 @@
       <workItem from="1552137195929" duration="19418000" />
       <workItem from="1552228840407" duration="1088000" />
       <workItem from="1552503364539" duration="2369000" />
-      <workItem from="1552742090412" duration="2219000" />
+      <workItem from="1552742090412" duration="5240000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="303248000" />
+    <option name="totallyTimeSpent" value="306269000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="-8" y="-8" width="1382" height="744" extended-state="6" />
@@ -494,7 +492,7 @@
       <window_info anchor="bottom" id="Version Control" order="10" weight="0.32894737" />
       <window_info anchor="bottom" id="Run" order="2" />
       <window_info id="npm" order="2" side_tool="true" />
-      <window_info anchor="bottom" x="165" y="340" width="1036" height="48" id="Terminal" order="13" visible="true" weight="0.3256579" />
+      <window_info active="true" anchor="bottom" x="165" y="340" width="1036" height="48" id="Terminal" order="13" visible="true" weight="0.28289473" />
       <window_info content_ui="combo" x="549" y="60" width="268" height="608" id="Project" order="0" sideWeight="0.49342105" type="SLIDING" weight="0.22885196" />
       <window_info anchor="bottom" id="Docker" order="11" show_stripe_button="false" />
       <window_info anchor="right" id="Database" order="3" weight="0.32980332" />
@@ -712,17 +710,17 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/resources/views/client/calculation.blade.php">
+    <entry file="file://$PROJECT_DIR$/.gitignore">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="132">
-          <caret line="371" column="46" selection-start-line="371" selection-start-column="46" selection-end-line="371" selection-end-column="46" />
+        <state relative-caret-position="105">
+          <caret line="5" lean-forward="true" selection-start-line="5" selection-end-line="5" />
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/app/Http/Controllers/DemoController.php">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="165">
-          <caret line="69" column="42" selection-start-line="69" selection-start-column="22" selection-end-line="69" selection-end-column="42" />
+        <state relative-caret-position="3282">
+          <caret line="190" column="43" selection-start-line="190" selection-start-column="27" selection-end-line="190" selection-end-column="43" />
           <folding>
             <element signature="e#40#57#0#PHP" expanded="true" />
             <element signature="e#134#788#0#PHP" />
@@ -730,10 +728,10 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/.gitignore">
+    <entry file="file://$PROJECT_DIR$/resources/views/client/calculation.blade.php">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="105">
-          <caret line="5" column="5" selection-start-line="5" selection-start-column="5" selection-end-line="5" selection-end-column="5" />
+        <state relative-caret-position="201">
+          <caret line="194" column="82" lean-forward="true" selection-start-line="194" selection-start-column="82" selection-end-line="194" selection-end-column="82" />
         </state>
       </provider>
     </entry>
