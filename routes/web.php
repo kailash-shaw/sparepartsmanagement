@@ -49,6 +49,7 @@ Route::prefix('client')->group(function () {
         Route::prefix('demo')->group(function () {
             Route::match(['get', 'post'], '/{id?}', 'DemoController@slideData');
             Route::get('calculation', 'DemoController@calculation');
+
         });
 
         Route::get('form', function () {
@@ -62,3 +63,4 @@ Route::prefix('client')->group(function () {
 
 
 
+Route::get('result', 'DemoController@result1');

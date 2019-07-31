@@ -86,7 +86,9 @@ class DemoController extends Controller
                     $pr_sum = $this->inventory_carring_cost($spare_part_cost, $stock_out_cost, $rate_of_interest, $k, $key);
 
                     $pr_sum_total += $pr_sum * $value;
-                    // $pr_sum_array[$k][]=[$pr_sum,$pr_sum*$value];
+
+                    //used for print
+                     $pr_sum_array[$k][]=[$pr_sum,$pr_sum*$value];
                 }
                 $pr_sum_array[$k]['total'] = $pr_sum_total;
             }
@@ -145,11 +147,13 @@ class DemoController extends Controller
             pr("====:- grand total cost of failure + inventory carrying cost -:===", 0);
             $grand_total = 0;
             $grand_total_arr = [];
+
+
             for ($gt = 0; $gt <= $total_spare_in_stock; $gt++) {
                 $grand_total = $optimal_sum_array[$gt]['total'] + $pr_sum_array[$gt]['total'];
                 $grand_total_arr[$gt] = round($grand_total, 2);
             }
-            dump($grand_total_arr);
+           // dd($grand_total_arr);
 
 
             //$max_age_sp = $request->input('max_age_sp');
@@ -171,17 +175,21 @@ class DemoController extends Controller
 
                 'inventory_carrying_cost_rate' => $inventory_carrying_cost_rate,
                 'probability_failures' => $probability,
+                'cost_of_failure_probability_failure_cost'=>$pr_sum_array,
                 'optimal_sum_array' => $optimal_sum_array,
                 'grand_total_arr' => $grand_total_arr
             ]);
 
             pr('===:- End -:===', 0);
 
-            return back();
-//            dd($request->all());
+            return redirect('result');
+
         }
 
 
+    }
+    public function result1(){
+        return view('client.result');
     }
 
     public function inventory_carring_cost($spare_part_cost, $stock_out_cost, $rate_of_interest, $instock, $stock_out)

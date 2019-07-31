@@ -100,7 +100,8 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                                     <select name="max_age_sp" id="max_age_sp">
                                                         <option>select years</option>
                                                         @for($x=1;$x<=10;$x++)
-                                                            <option {{ $max_age_sp==$x?'selected':''}}  value="{{$x}}">{{$x}}</option>
+                                                            <option
+                                                                {{ $max_age_sp==$x?'selected':''}}  value="{{$x}}">{{$x}}</option>
                                                         @endfor
                                                     </select>
                                                 </div>
@@ -292,7 +293,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                                 <div class="input-group">
                                                     <div class="input-group-prepend">
                                                         <div class="input-group-text btn-danger text-dark"><i
-                                                                    class="fa fa-close"></i></div>
+                                                                class="fa fa-close"></i></div>
                                                     </div>
                                                     <a href="{{url('admin/category/list')}}"
                                                        class="btn btn-outline-danger">Cancel </a>
@@ -300,7 +301,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                                 <div class="input-group offset-1">
                                                     <div class="input-group-prepend">
                                                         <div class="input-group-text btn-info text-dark"><i
-                                                                    class="fa fa-save"></i></div>
+                                                                class="fa fa-save"></i></div>
                                                     </div>
                                                     <button type="submit" class="btn btn-outline-info">Save</button>
                                                 </div>
@@ -316,79 +317,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                 </div>
             </section>
 
-            <hr>
-            @if(Session()->has('probability_failures'))
 
-                {{--{{dd(Session()->get('probability_failures') )}}--}}
-                <h1>Probability Failures</h1>
-                <table class="table">
-                    <thead class="thead-light">
-                    <tr>
-                        <th>Number of failurs</th>
-                        <th>Probability</th>
-                    </tr>
-                    </thead>
-                    <tbody>
-                    {{--{{ pr(Session()->get('optimal_sum_array'),0)}}--}}
-
-                    @foreach(Session()->get('probability_failures') as $key=>$value)
-                        <tr>
-                            <td>{{$key}}</td>
-                            <td>{{$value}}</td>
-                        </tr>
-                    @endforeach
-                    </tbody>
-                </table>
-            @endif
-            <hr>
-            @if(Session()->has('optimal_sum_array'))
-                <h1> Inventory Carrying cost by probability failures</h1>
-                <table class="table">
-                    <thead class="thead-light">
-                    <tr>
-                        <th>Number of spare in stock</th>
-                        <th>Inventory carrying cost (Total)</th>
-                    </tr>
-                    </thead>
-                    <tbody>
-                    {{--{{ pr(Session()->get('optimal_sum_array'),0)}}--}}
-
-                    @foreach(Session()->get('optimal_sum_array') as $key=>$value)
-                        <tr>
-                            <td>{{$key}}</td>
-                            <td>{{$value['total']}}</td>
-                        </tr>
-                    @endforeach
-                    </tbody>
-                </table>
-            @endif
-
-            <hr>
-            @if(Session()->has('grand_total_arr'))
-
-                <h1>Cost of failure + Inventory carrying cost</h1>
-                <table class="table">
-                    <thead class="thead-light">
-                    <tr>
-                        <th>Number of spare in stock</th>
-                        <th>Cost of failure + <br>Inventory carrying cost (Total)</th>
-                    </tr>
-                    </thead>
-                    <tbody>
-                    {{--{{ pr(Session()->get('optimal_sum_array'),0)}}--}}
-
-                    @foreach(Session()->get('grand_total_arr') as $key=>$value)
-                        <tr>
-                            <td>{{$key}}</td>
-                            <td>{{$value}}</td>
-                        </tr>
-                    @endforeach
-                    </tbody>
-                </table>
-
-
-
-            @endif
 
         </div>
     </section>
