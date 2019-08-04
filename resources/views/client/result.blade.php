@@ -45,6 +45,9 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
             bottom: auto;
             color: #000;
         }
+        .table td, .table th {
+            font-size: .9rem;
+        }
     </style>
 @endsection
 
@@ -56,8 +59,15 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
         <div class="container-fluid">
             <ul class="breadcrumb">
                 <li class="breadcrumb-item"><a href="{{url('/')}}"><i class="icon-home"></i> Home</a></li>
-                <li class="breadcrumb-item active">calculation</li>
+                <li class="breadcrumb-item active text-danger">Result</li>
+
             </ul>
+            <span class="pull-right"><div class="input-group offset-1">
+
+                                                    <a href="{{url('calculation')}}" class="btn btn-outline-warning">Back</a>
+
+                                                </div>
+            </span>
         </div>
     </div>
 
@@ -89,7 +99,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                     <td>{{Session()->has('stock_out_cost')?Session()->get('stock_out_cost'):''}}</td>
                 </tr>
                 <tr>
-                    <th>interest rate on working capital (compound)</th>
+                    <th>Interest rate on working capital (compound)</th>
                     <td>{{Session()->has('rate_of_interest')?Session()->get('rate_of_interest'):''}}</td>
                 </tr>
                 <tr>
@@ -140,7 +150,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                         <th colspan="3" class="text-lg-center">FAILURES ( Cost of failure in Rs. )</th>
                     </tr>
                     <tr>
-                        @foreach(Session()->get('cost_of_failure_probability_failure_cost') as $key=>$value)
+                        @foreach(Session()->get('probability_failures') as $key=>$value)
                             <th>{{$key}}</th>
                         @endforeach
 
@@ -176,7 +186,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
                     </tr>
                     <tr>
-                        @foreach(Session()->get('cost_of_failure_probability_failure_cost') as $key=>$value)
+                        @foreach(Session()->get('probability_failures') as $key=>$value)
                             <th>{{$key}}</th>
 
                         @endforeach

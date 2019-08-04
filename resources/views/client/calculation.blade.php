@@ -56,7 +56,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
         <div class="container-fluid">
             <ul class="breadcrumb">
                 <li class="breadcrumb-item"><a href="{{url('/')}}"><i class="icon-home"></i> Home</a></li>
-                <li class="breadcrumb-item active">calculation</li>
+                <li class="breadcrumb-item active text-danger">Calculation</li>
             </ul>
         </div>
     </div>
@@ -79,7 +79,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                         <div class="col-lg-12">
                             <div class="card">
                                 <div class="card-header  d-flex align-items-center">
-                                    <h4>Put the data and get the figure </h4>
+                                    <h4 class="text-info">Put the data and get the figure  </h4>
                                     @if( Session()->has('msg') )
                                         <spane class="card-text text-success offset-1">
                                             {{ Session()->get('msg') }}
@@ -203,7 +203,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                         </div>
                                         <div class="line"></div>
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">interest rate on working capital
+                                            <label class="col-sm-2 form-control-label">Interest rate on working capital
                                                 <small>(compound)</small>
                                             </label>
                                             <div class="col-sm-10">
@@ -259,7 +259,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                         </div>
                                         <div class="row">
                                             <label class="col-sm-2 form-control-label">Inventory carrying cost
-                                                rate</label>
+                                                rate (per annum)</label>
                                             <div class="col-sm-10">
                                                 <div class="form-group-material">
 
@@ -292,16 +292,18 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
                                                 <div class="input-group">
                                                     <div class="input-group-prepend">
-                                                        <div class="input-group-text btn-danger text-dark"><i
-                                                                class="fa fa-close"></i></div>
+                                                        <div class="input-group-text btn-danger text-dark">
+                                                            <i class="fa fa-close"></i>
+                                                        </div>
                                                     </div>
                                                     <a href="{{url('admin/category/list')}}"
                                                        class="btn btn-outline-danger">Cancel </a>
                                                 </div>
                                                 <div class="input-group offset-1">
                                                     <div class="input-group-prepend">
-                                                        <div class="input-group-text btn-info text-dark"><i
-                                                                class="fa fa-save"></i></div>
+                                                        <div class="input-group-text btn-info text-dark">
+                                                            <i class="fa fa-save"></i>
+                                                        </div>
                                                     </div>
                                                     <button type="submit" class="btn btn-outline-info">Save</button>
                                                 </div>

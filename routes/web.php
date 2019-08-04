@@ -43,14 +43,15 @@ Route::prefix('client')->group(function () {
 
     Route::middleware(['auth'])->group(function () {
         Route::get('dashboard', 'DashboardController@index');
-        Route::match(['get', 'post'], 'calculation', 'DemoController@calculation');
+
         Route::post('update-user-performance', 'DemoController@userPerformance')->name('updateUserPerformance');
 
-        Route::prefix('demo')->group(function () {
+//        Route::prefix('demo')->group(function () {
             Route::match(['get', 'post'], '/{id?}', 'DemoController@slideData');
-            Route::get('calculation', 'DemoController@calculation');
+//            Route::match(['get', 'post'], 'calculation', 'DemoController@calculation');
 
-        });
+
+//        });
 
         Route::get('form', function () {
             return view('forms');
@@ -60,7 +61,10 @@ Route::prefix('client')->group(function () {
 
 });
 
+Route::middleware(['auth'])->group(function () {
+    Route::match(['get', 'post'], 'calculation', 'DemoController@calculation');
+    Route::get('result', 'DemoController@result1')->name('result');
+});
 
 
 
-Route::get('result', 'DemoController@result1');

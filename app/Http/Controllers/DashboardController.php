@@ -7,6 +7,8 @@ use Illuminate\Http\Request;
 class dashboardController extends Controller
 {
     public function index(){
-        return view('client.dashboard');
+        $url = 'calculation/';
+        return view('client.calculation', compact('url'));
+//        return view('client.dashboard');
     }
 }
