@@ -1,7 +1,7 @@
 <?php
 
 
-Route::match(['get', 'post'], 'register', 'LoginController@register');
+Route::match(['get', 'post'], 'register', 'LoginController@register')->middleware('auth');
 Route::get('login', 'LoginController@login')->name('login');
 Route::match(['get', 'post'], 'forget-password', 'LoginController@forgetPassword')->name('forgetPassword');
 Route::post('authenticate', 'LoginController@authenticate')->name('login');
@@ -62,7 +62,7 @@ Route::prefix('client')->group(function () {
 });
 
 Route::middleware(['auth'])->group(function () {
-    Route::match(['get', 'post'], 'calculation', 'DemoController@calculation');
+    Route::match(['get', 'post'], 'calculation', 'DemoController@calculation')->name('calculation');
     Route::get('result', 'DemoController@result1')->name('result');
 });
 

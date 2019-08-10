@@ -11,6 +11,9 @@ class LoginController extends Controller
 {
     public function login()
     {
+        if(Auth::check()){
+            return redirect('calculation');
+        }
        return view('auth.login');
     }
 
@@ -28,7 +31,7 @@ class LoginController extends Controller
 
         if (Auth::attempt($credentials)) {
             // Authentication passed...
-            return redirect()->intended('admin/dashboard');
+            return redirect()->intended('calculation');
         }
     }
 
@@ -67,6 +70,7 @@ class LoginController extends Controller
     public function logout(Request $request)
     {
         Auth::logout();
+        $request->session()->flush();
         $request->session()->flash('alert-type', 'alert-success');
         $request->session()->flash('msg', 'You have successful logout.');
         return redirect('login');

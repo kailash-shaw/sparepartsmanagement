@@ -1,6 +1,6 @@
 <?php
 
-$max_age_sp = Session()->has('max_age_sp') ? Session()->get('max_age_sp') : 10;
+$max_age_sp = Session()->has('max_age_sp') ? Session()->get('max_age_sp') : 0;
 $user_data_record = Session()->has('user_data_record') ? Session()->get('user_data_record') : [];
 $spare_part_cost = Session()->has('spare_part_cost') ? Session()->get('spare_part_cost') : null;
 $stock_out_cost = Session()->has('stock_out_cost') ? Session()->get('stock_out_cost') : null;
@@ -91,25 +91,31 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                           enctype="multipart/form-data" id="calculation">
                                         @csrf
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">Maximum age of spare
-                                                parts</label>
-                                            <div class="col-sm-10">
+                                            <label class="col-sm-4 form-control-label">
+                                                Specified span of time under consideration
+                                            </label>
+                                            <div class="col-sm-8">
                                                 <div class="form-group-material">
 
+                                                    <input type="number"
+                                                           name="max_age_sp"
+                                                           min="1"
+                                                           class="input-material"
+                                                           id="max_age_sp"
+                                                           required
+                                                           data-msg-required="Please enter spare part cost."
+                                                           data-msg-min="Please max age of spare parts."
+                                                           value="{{ $max_age_sp?$max_age_sp:'' }}">
+                                                    <label for="max_age_sp" class="label-material">
+                                                        Specified span of time under consideration
+                                                    </label>
 
-                                                    <select name="max_age_sp" id="max_age_sp">
-                                                        <option>select years</option>
-                                                        @for($x=1;$x<=10;$x++)
-                                                            <option
-                                                                {{ $max_age_sp==$x?'selected':''}}  value="{{$x}}">{{$x}}</option>
-                                                        @endfor
-                                                    </select>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="line"></div>
                                         <div class="row">
-                                            <label class="col-sm-12 form-control-label">10 Year performance </label>
+                                            <label class="col-sm-12 form-control-label">Performance during specified span of time under consideration </label>
                                             <div class="col-sm-12">
                                                 <div class="form-group-material">
                                                     <br>
@@ -146,166 +152,133 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                                         </div>
                                         <div class="line"></div>
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">Spare Part Cost</label>
-                                            <div class="col-sm-10">
+                                            <label class="col-sm-4 form-control-label">Value/Cost of spare parts  </label>
+                                            <div class="col-sm-8">
                                                 <div class="form-group-material">
+                                                    <input id="spare_part_cost"
+                                                           type="number"
+                                                           min="1"
+                                                           name="spare_part_cost"
+                                                           class="input-material"
+                                                           required
+                                                           data-msg-required="Please enter spare part cost."
+                                                           data-msg-min="Please provide spare parts cost."
+                                                           value="{{ $spare_part_cost?$spare_part_cost:'' }}">
 
-
-                                                    <div class="col-sm-5">
-                                                        <div class="form-group-material">
-
-
-                                                            <input id="spare_part_cost"
-                                                                   type="number"
-                                                                   min="1"
-                                                                   name="spare_part_cost"
-                                                                   class="input-material"
-                                                                   required
-                                                                   data-msg-required="Please enter spare part cost."
-                                                                   data-msg-min="Please provide spare parts cost."
-                                                                   value="{{ $spare_part_cost?$spare_part_cost:0 }}"
-                                                            >
-                                                            <label for="spare_part_cost" class="label-material">spare
-                                                                part cost</label>
-                                                        </div>
-                                                    </div>
+                                                    <label for="spare_part_cost" class="label-material">
+                                                        Spare part cost
+                                                    </label>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="line"></div>
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">Stock out cost</label>
-                                            <div class="col-sm-10">
+                                            <label class="col-sm-4 form-control-label">Stock out cost</label>
+                                            <div class="col-sm-8">
                                                 <div class="form-group-material">
 
+                                                    <input id="stock_out_cost"
+                                                           type="number"
+                                                           min="1"
+                                                           name="stock_out_cost"
+                                                           class="input-material"
+                                                           required
+                                                           data-msg-required="Please enter stock out cost."
+                                                           data-msg-min="Please provide stock out cost."
+                                                           value="{{ $stock_out_cost?$stock_out_cost:'' }}">
 
-                                                    <div class="col-sm-5">
-                                                        <div class="form-group-material">
-
-
-                                                            <input id="stock_out_cost"
-                                                                   type="number"
-                                                                   min="1"
-                                                                   name="stock_out_cost"
-                                                                   class="input-material"
-                                                                   required
-                                                                   data-msg-required="Please enter stock out cost."
-                                                                   data-msg-min="Please provide stock out cost."
-                                                                   value="{{ $stock_out_cost?$stock_out_cost:0 }}"
-                                                            >
-                                                            <label for="stock_out_cost" class="label-material">stock out
-                                                                cost
-                                                            </label>
-                                                        </div>
-                                                    </div>
+                                                    <label for="stock_out_cost" class="label-material">
+                                                        Stock out cost
+                                                    </label>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="line"></div>
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">Interest rate on working capital
-                                                <small>(compound)</small>
+                                            <label class="col-sm-4 form-control-label">
+                                                Rate of interest on working capital
                                             </label>
-                                            <div class="col-sm-10">
+                                            <div class="col-sm-8">
                                                 <div class="form-group-material">
 
-
-                                                    <div class="col-sm-5">
-                                                        <div class="form-group-material">
-
-
-                                                            <input id="rate_of_interest"
-                                                                   type="number"
-                                                                   min="0"
-                                                                   name="rate_of_interest"
-                                                                   class="input-material"
-                                                                   required
-                                                                   data-msg-required="Please enter rate of interest."
-                                                                   value="{{ $rate_of_interest?$rate_of_interest:0 }}"
-                                                            >
-                                                            <label for="rate_of_interest" class="label-material">rate of
-                                                                interest</label>
-                                                        </div>
-                                                    </div>
+                                                    <input id="rate_of_interest"
+                                                           type="number"
+                                                           min="0"
+                                                           name="rate_of_interest"
+                                                           class="input-material"
+                                                           required
+                                                           data-msg-required="Please enter rate of interest."
+                                                           value="{{ $rate_of_interest?$rate_of_interest:'' }}">
+                                                    <label for="rate_of_interest" class="label-material">
+                                                        Rate of interest
+                                                    </label>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="line"></div>
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">Total spare in stock</label>
-                                            <div class="col-sm-10">
+                                            <label class="col-sm-4 form-control-label">Spare part in stock</label>
+                                            <div class="col-sm-8">
                                                 <div class="form-group-material">
 
+                                                    <input id="total_spare_in_stock"
+                                                           type="number"
+                                                           min="0"
+                                                           name="total_spare_in_stock"
+                                                           class="input-material"
+                                                           required
+                                                           data-msg-required="Please enter total spare in stock."
+                                                           value="{{ $total_spare_in_stock?$total_spare_in_stock:'' }}">
 
-                                                    <div class="col-sm-5">
-                                                        <div class="form-group-material">
+                                                    <label for="total_spare_in_stock" class="label-material">
+                                                        Total spare in stock
+                                                    </label>
 
-
-                                                            <input id="total_spare_in_stock"
-                                                                   type="number"
-                                                                   min="0"
-                                                                   name="total_spare_in_stock"
-                                                                   class="input-material"
-                                                                   required
-                                                                   data-msg-required="Please enter total spare in stock."
-                                                                   value="{{ $total_spare_in_stock?$total_spare_in_stock:0 }}"
-                                                            >
-                                                            <label for="total_spare_in_stock" class="label-material">total
-                                                                spare in stock</label>
-                                                        </div>
-                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="row">
-                                            <label class="col-sm-2 form-control-label">Inventory carrying cost
-                                                rate (per annum)</label>
-                                            <div class="col-sm-10">
+                                            <label class="col-sm-4 form-control-label">Inventory carrying cost
+                                                 <br><small>(In percentage, per annum)</small></label>
+                                            <div class="col-sm-8">
                                                 <div class="form-group-material">
 
+                                                    <input id="inventory_carrying_cost_rate"
+                                                           type="number"
+                                                           min="1"
+                                                           name="inventory_carrying_cost_rate"
+                                                           class="input-material"
+                                                           required
+                                                           data-msg-required="Please enter inventory carrying cost rate per."
+                                                           value="{{ $inventory_carrying_cost_rate?$inventory_carrying_cost_rate:'' }}">
+                                                    <label for="inventory_carrying_cost_rate" class="label-material">
+                                                        Rate per annum
+                                                    </label>
 
-                                                    <div class="col-sm-5">
-                                                        <div class="form-group-material">
-
-
-                                                            <input id="inventory_carrying_cost_rate"
-                                                                   type="number"
-                                                                   min="0"
-                                                                   name="inventory_carrying_cost_rate"
-                                                                   class="input-material"
-                                                                   required
-                                                                   data-msg-required="Please enter inventory carrying cost rate."
-                                                                   value="{{ $inventory_carrying_cost_rate?$inventory_carrying_cost_rate:25 }}"
-                                                            >
-                                                            <label for="inventory_carrying_cost_rate"
-                                                                   class="label-material">inventory carrying cost
-                                                                rate</label>
-                                                        </div>
-                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="line"></div>
                                         <div class="form-group row">
-                                            <div class="col-sm-4 offset-sm-2 form-inline">
+                                            <div class="col-sm-4 offset-sm-4 form-inline">
 
 
                                                 <div class="input-group">
                                                     <div class="input-group-prepend">
-                                                        <div class="input-group-text btn-danger text-dark">
-                                                            <i class="fa fa-close"></i>
+                                                        <div class="input-group-text btn-warning text-dark">
+                                                            <i class="fa fa-refresh"></i>
                                                         </div>
                                                     </div>
-                                                    <a href="{{url('admin/category/list')}}"
-                                                       class="btn btn-outline-danger">Cancel </a>
+                                                    <button type="reset" class="btn btn-outline-warning rounded-right">Reset</button>
                                                 </div>
                                                 <div class="input-group offset-1">
                                                     <div class="input-group-prepend">
                                                         <div class="input-group-text btn-info text-dark">
-                                                            <i class="fa fa-save"></i>
+                                                            <i class="fa fa-check-square-o"></i>
                                                         </div>
                                                     </div>
-                                                    <button type="submit" class="btn btn-outline-info">Save</button>
+
+                                                    <button type="submit" class="btn btn-outline-info rounded-right">Check Result</button>
                                                 </div>
 
 

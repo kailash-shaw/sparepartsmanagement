@@ -62,11 +62,10 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                 <li class="breadcrumb-item active text-danger">Result</li>
 
             </ul>
-            <span class="pull-right"><div class="input-group offset-1">
-
-                                                    <a href="{{url('calculation')}}" class="btn btn-outline-warning">Back</a>
-
-                                                </div>
+            <span class="pull-right">
+                <div class="input-group offset-1">
+                    <a href="{{url('calculation')}}" class="btn btn-outline-warning rounded">Back</a>
+                </div>
             </span>
         </div>
     </div>
@@ -87,28 +86,30 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
 
                 <tr>
-                    <th>Maximum age of spare parts</th>
-                    <td>{{Session()->has('max_age_sp')?Session()->get('max_age_sp'):''}}</td>
+                    <th>Specified span of time under consideration</th>
+                    <td>{{Session()->has('max_age_sp')?Session()->get('max_age_sp').'year':''}} </td>
                 </tr>
                 <tr>
-                    <th>Spare Part Cost</th>
-                    <td>{{Session()->has('spare_part_cost')?Session()->get('spare_part_cost'):''}}</td>
-                </tr>
-                <tr>
-                    <th>Stock out cost</th>
-                    <td>{{Session()->has('stock_out_cost')?Session()->get('stock_out_cost'):''}}</td>
-                </tr>
-                <tr>
-                    <th>Interest rate on working capital (compound)</th>
-                    <td>{{Session()->has('rate_of_interest')?Session()->get('rate_of_interest'):''}}</td>
-                </tr>
-                <tr>
-                    <th>Total spare in stock </th>
+                    <th>Spare part in stock</th>
                     <td>{{Session()->has('total_spare_in_stock')?Session()->get('total_spare_in_stock'):''}}</td>
                 </tr>
                 <tr>
-                    <th>Inventory carrying cost rate </th>
-                    <td>{{Session()->has('inventory_carrying_cost_rate')?Session()->get('inventory_carrying_cost_rate'):''}}</td>
+                    <th>Value/Cost of spare parts</th>
+                    <td>{{Session()->has('spare_part_cost')?'Rs.'.Session()->get('spare_part_cost'):''}}</td>
+                </tr>
+                <tr>
+                    <th>Stock out cost</th>
+                    <td> {{Session()->has('stock_out_cost')?'Rs.'.Session()->get('stock_out_cost'):''}}</td>
+                </tr>
+                <tr>
+                    <th>Rate of interest on working capital </th>
+                    <td>{{Session()->has('rate_of_interest')?Session()->get('rate_of_interest').'%':''}}</td>
+                </tr>
+
+                <tr>
+                    <th>Inventory carrying cost
+                        <small>(In percentage, per annum)</small> </th>
+                    <td>{{Session()->has('inventory_carrying_cost_rate')?Session()->get('inventory_carrying_cost_rate').'%':''}}</td>
                 </tr>
 
                 </tbody>
@@ -118,7 +119,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
             @if(Session()->has('probability_failures'))
 
                 {{--{{dd(Session()->get('probability_failures') )}}--}}
-                <h1 class="text-info">Failures Probability</h1>
+                <h1 class="text-info">Failures probability</h1>
                 <table class="table">
                     <thead class="thead-light">
                     <tr>
@@ -132,7 +133,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                     @foreach(Session()->get('probability_failures') as $key=>$value)
                         <tr>
                             <td>{{$key}}</td>
-                            <td>{{$value}}</td>
+                            <td>{{round($value,2)}}</td>
                         </tr>
                     @endforeach
                     </tbody>
@@ -142,12 +143,12 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
             @if(Session()->has('cost_of_failure_probability_failure_cost'))
 
                 {{--{{dd(Session()->get('probability_failures') )}}--}}
-                <h1 class="text-info">Cost Of Failure</h1>
+                <h1 class="text-info">Cost of failure in Rs <small>(Present cost) </small></h1>
                 <table class="table table-active table-hover">
                     <thead>
                     <tr>
                         <th rowspan="2">Number spare in stock</th>
-                        <th colspan="3" class="text-lg-center">FAILURES ( Cost of failure in Rs. )</th>
+                        <th colspan="3" class="text-lg-center">FAILURES  (Present cost of failure in Rs)</th>
                     </tr>
                     <tr>
                         @foreach(Session()->get('probability_failures') as $key=>$value)
@@ -177,12 +178,12 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                     @endforeach
                     </tbody>
                 </table>
-                <h1 class="text-info">Cost Of Probability Of Failure</h1>
+                <h1 class="text-info">Prensent cost of failure <small>(Derived by probability of failure)</small></h1>
                 <table class="table table table-active table-hover">
                     <thead>
                     <tr>
                         <th rowspan="2">Number spare in stock</th>
-                        <th colspan="4" class="text-lg-center">Calculation of total cost</th>
+                        <th colspan="4" class="text-lg-center">Total cost of failure</th>
 
                     </tr>
                     <tr>
@@ -203,7 +204,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                             @foreach($value as $k1=>$v1)
 
                                 <td>
-                                    {{ $k1!=='total'?round($v1[1]):round($v1)}}
+                                    {{ $k1!=='total'?round($v1[1],2):round($v1,2)}}
                                 </td>
 
                             @endforeach
@@ -217,27 +218,117 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
 
             <hr>
-
             @if(Session()->has('optimal_sum_array'))
-                <h1 class="text-info"> Inventory Carrying Cost By Probability Failures</h1>
-                <table class="table">
-                    <thead class="thead-light">
+                <h1 class="text-info"> Consideration of inventory carrying cost </h1>
+
+                <table class="table table table-active table-hover">
+                    <thead>
                     <tr>
-                        <th>Number of spare in stock</th>
-                        <th>Inventory carrying cost (Total)</th>
+                        <th rowspan="2">Number spare in stock</th>
+                        <th colspan="4" class="text-lg-center"> No of failure in given span of time ( {{Session()->has('max_age_sp')?Session()->get('max_age_sp'):''}} Years )</th>
+
                     </tr>
+                    <tr>
+                        @foreach(Session()->get('probability_failures') as $key=>$value)
+                            <th>{{$key}}</th>
+
+                        @endforeach
+{{--                        <th colspan="3">Total</th>--}}
+                    </tr>
+
                     </thead>
                     <tbody>
-                    {{--{{ pr(Session()->get('optimal_sum_array'),0)}}--}}
-
+                    <?php $i = 0; ?>
                     @foreach(Session()->get('optimal_sum_array') as $key=>$value)
-                        <tr class="">
-                            <td>{{$key}}</td>
-                            <td>{{$value['total']}}</td>
+                        <?php
+                        unset($value['total']);
+                        unset($value['string']);
+                        ?>
+                        <tr>
+                            <th>{{$i++}}</th>
+                            @foreach($value as $k1=>$v1)
+
+                                    <td>{{round($v1,2)}}</td>
+{{--                                @if($k1=='total')--}}
+{{--                                    <td>{{$key}}------{{round($value['total'],2)}}</td>--}}
+{{--                                @else--}}
+{{--                                    <td>--}}
+{{--                                        {{$key}}------{{ round($v1,2)}}--}}
+{{--                                    </td>--}}
+{{--                                @endif--}}
+
+
+                            @endforeach
+
                         </tr>
+
                     @endforeach
                     </tbody>
                 </table>
+
+
+
+                <hr>
+
+                <h1 class="text-info"> Inventory carrying cost by probability </h1>
+
+                <table class="table table table-active table-hover">
+                    <thead>
+                    <tr>
+                        <th rowspan="2">Number spare in stock</th>
+                        <th colspan="4" class="text-lg-center"> Multiplying each carrying cost by corresponding probability </th>
+
+                    </tr>
+                    <tr>
+                        @foreach(Session()->get('probability_failures') as $key=>$value)
+                            <th>{{$key}}</th>
+
+                        @endforeach
+                        <th colspan="3">Total</th>
+                    </tr>
+
+                    </thead>
+                    <tbody>
+                    <?php $i = 0; ?>
+                    @foreach(Session()->get('optimal_sum_array') as $key=>$value)
+                        <tr>
+                            <th>{{$i++}}</th>
+                            @foreach($value['string'] as $k1=>$v1)
+                                    <td>{{$v1 }}</td>
+                            @endforeach
+                            <td>{{$value['total']}}</td>
+                        </tr>
+
+                    @endforeach
+                    </tbody>
+                </table>
+
+
+
+
+
+
+
+{{--                <hr>--}}
+{{--                <h1 class="text-info"> Inventory carrying cost by probability <small>( Multiplying each carrying cost by corresponding probability)</small> </h1>--}}
+{{--                <table class="table">--}}
+{{--                    <thead class="thead-light">--}}
+{{--                    <tr>--}}
+{{--                        <th>Number of spare in stock</th>--}}
+{{--                        <th>Inventory carrying cost (Total)</th>--}}
+{{--                    </tr>--}}
+{{--                    </thead>--}}
+{{--                    <tbody>--}}
+
+
+{{--                    @foreach(Session()->get('optimal_sum_array') as $key=>$value)--}}
+{{--                        <tr class="">--}}
+{{--                            <td>{{$key}}</td>--}}
+{{--                            <td>{{$value['total']}}</td>--}}
+{{--                        </tr>--}}
+{{--                    @endforeach--}}
+{{--                    </tbody>--}}
+{{--                </table>--}}
             @endif
 
 
@@ -263,10 +354,9 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                     @endforeach
                     </tbody>
                 </table>
-
-
-
             @endif
+
+
 
         </div>
     </section>

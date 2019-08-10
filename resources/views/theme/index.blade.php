@@ -62,6 +62,12 @@
     <link rel="stylesheet" href="{{url('/')}}/theme/css/custom.css">
     <link rel="stylesheet" href="{{url('/')}}/theme/css/timeline.css">
     <!--<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">-->
+
+    <style>
+        .single-hero-post .hero-slides-content h2{
+            font-size: 30px;
+        }
+    </style>
 </head>
 
 <body>
@@ -200,13 +206,13 @@
 
 <!-- ##### Hero Area Start ##### -->
 <section class="hero-area">
-    <div class="hero-post-slides owl-carousel">
+    <div class="hero-post-slides owl-carousel" style="height: 650px;">
 
         <!-- Single Hero Post -->
-        <div class="single-hero-post bg-overlay">
+        <div class="single-hero-post bg-overlay" style="height: 650px;">
             <!-- Post Image -->
             <div class="slide-img bg-img"
-                 style="background-image: url('{{url('/')}}/theme/img/slider-img/1.jpg');"></div>
+                 style="background-image: url('{{url('/')}}/theme/img/slider-img/1.jpg'); height: 700px; "></div>
             <div class="container h-100">
                 <div class="row h-100 align-items-center">
                     <div class="col-12">
@@ -232,10 +238,10 @@
         </div>
 
         <!-- Single Hero Post -->
-        <div class="single-hero-post bg-overlay">
+        <div class="single-hero-post bg-overlay" style="height: 650px;">
             <!-- Post Image -->
             <div class="slide-img bg-img"
-                 style="background-image: url('{{url('/')}}/theme/img/slider-img/2.jpg');"></div>
+                 style="background-image: url('{{url('/')}}/theme/img/slider-img/2.jpg'); height: 700px; "></div>
             <div class="container h-100">
                 <div class="row h-100 align-items-center">
                     <div class="col-12">
@@ -795,8 +801,8 @@
                             <p><span>Address:</span> 51/1a, Satish Mukherjee Road, Kolkata West Bengal, India</p>
                             <p><span>Phone:</span> +91 9163003896</p>
                             <p><span>Email:</span> info@sparepartsmanagment.in</p>
-                            <p><span>Open hours:</span> Mon - Sat: 8 AM to 9 PM</p>
-                            <p><span>Happy hours:</span> Sat: 2 PM to 4 PM</p>
+                            <p><span>Working hours:</span> Mon - Sat: 8 AM to 9 PM</p>
+
                         </div>
                     </div>
                 </div>

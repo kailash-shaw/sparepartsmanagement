@@ -5,10 +5,15 @@
 
     // :: 1.0 Preloader Active Code
     browserWindow.on('load', function () {
-        $('.preloader').fadeOut('slow', function () {
+        $('.preloader').fadeOut('fast', function () {
             $(this).remove();
         });
     });
+    setTimeout(()=>{
+        $('.preloader').fadeOut('fast', function () {
+            $(this).remove();
+        });
+    },3000)
 
     // :: 2.0 Nav Active Code
     if ($.fn.classyNav) {
@@ -37,8 +42,12 @@
             dots: false,
             autoplay: true,
             center: true,
-            autoplayTimeout: 5000,
-            smartSpeed: 1000
+            autoplayTimeout: 30000,
+            lazyLoad: true,
+            autoplayHoverPause:true,
+            smartSpeed: 2000,
+            animateIn: 'fadeIn',
+            animateOut: 'fadeOut',
         });
 
         testiSlides.owlCarousel({

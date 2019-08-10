@@ -38,7 +38,10 @@
             <div class="form-group text-center">
               <input id="register" type="submit" value="Login" class="btn btn-primary">
             </div>
-          </form><a href="{{url('forget-password')}}" class="forgot-pass">Forgot Password?</a><small>Do not have an account? </small><a href="{{url('register')}}" class="signup">Signup</a>
+          </form>
+            @if(Auth::check())
+{{--                <a href="{{url('forget-password')}}" class="forgot-pass">Forgot Password?</a><small>Do not have an account? </small><a href="{{url('register')}}" class="signup">Signup</a>--}}
+            @endif
         </div>
       </div>
     </div>
