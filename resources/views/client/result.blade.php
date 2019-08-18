@@ -168,7 +168,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                             @foreach($value as $k1=>$v1)
                                 @if($k1!=='total')
                                     <td>
-                                        {{round($v1[0])}}
+                                        {{round($v1[0],2)}}
                                     </td>
                                 @endif
                             @endforeach
@@ -204,7 +204,8 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
                             @foreach($value as $k1=>$v1)
 
                                 <td>
-                                    {{ $k1!=='total'?round($v1[1],2):round($v1,2)}}
+                                    {{ $k1!=='total'?$v1[1]:$v1}}
+{{--                                    {{ $k1!=='total'?round($v1[1],2):round($v1,2)}}--}}
                                 </td>
 
                             @endforeach

@@ -69,15 +69,21 @@ class DemoController extends Controller
             for ($k = 0; $k <= $total_spare_in_stock; $k++) {
                 $pr_sum_total = 0;
                 foreach ($probability as $key => $value) {
+//                    $pr_sum = round($this->inventory_carring_cost($spare_part_cost, $stock_out_cost, $rate_of_interest, $k, $key,$total_year));
                     $pr_sum = $this->inventory_carring_cost($spare_part_cost, $stock_out_cost, $rate_of_interest, $k, $key,$total_year);
 
-                    $pr_sum_total += $pr_sum * $value;
+                    $pr_sum_total += round($pr_sum * $value,2);
 
-                     $pr_sum_array[$k][]=[$pr_sum,$pr_sum*$value];
+                    $pr_sum_array_string="$pr_sum X $value=".round($pr_sum*$value,2);
+
+                     $pr_sum_array[$k][]=[$pr_sum,$pr_sum_array_string];
+
+
+                    //$pr_sum_array[$k]['string'][] = "$pr_sum X $value=".$value * $pr_sum_total;
                 }
                 $pr_sum_array[$k]['total'] = $pr_sum_total;
             }
-
+           // dd($pr_sum_array);
             $optimal_stock_rate = $inventory_carrying_cost_rate;// 25;
 
             $optimal_sum_array = [];
@@ -152,7 +158,7 @@ class DemoController extends Controller
         $rate_of_interest = $rate_of_interest;
         // $failular_year = 5;
 
-        $compound_interest = ($spare_part_cost + $rate_of_interest) / 100;
+        $compound_interest = round(($spare_part_cost + $rate_of_interest) / 100,2);
 
 
         $no_spare_in_stock = $instock;
@@ -170,7 +176,7 @@ class DemoController extends Controller
 
         foreach ($failular_year_assumption as $key => $failular_year) {
             if ($assum_no_fail_spare > $no_spare_in_stock && $key >= $no_spare_in_stock) {
-                $stock_out_sum += $stock_out_cost / pow(($compound_interest), $failular_year);
+                $stock_out_sum += round($stock_out_cost / pow(($compound_interest), $failular_year),2);
             }
             $k[$failular_year] = $stock_out_cost / pow(($compound_interest), $failular_year);
         }
