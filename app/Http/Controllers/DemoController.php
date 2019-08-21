@@ -118,7 +118,9 @@ class DemoController extends Controller
             $grand_total_arr = [];
             for ($gt = 0; $gt <= $total_spare_in_stock; $gt++) {
                 $grand_total = $optimal_sum_array[$gt]['total'] + $pr_sum_array[$gt]['total'];
-                $grand_total_arr[$gt] = round($grand_total, 2);
+                $grand_total_string=$pr_sum_array[$gt]['total'] ."+". $optimal_sum_array[$gt]['total']." = ".round($grand_total, 2);
+                //                $grand_total_arr[$gt] = round($grand_total, 2);
+                $grand_total_arr[$gt] = $grand_total_string;
             }
 
 
