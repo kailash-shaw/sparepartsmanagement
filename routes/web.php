@@ -63,7 +63,7 @@ Route::prefix('client')->group(function () {
 
 Route::middleware(['auth'])->group(function () {
     Route::match(['get', 'post'], 'calculation', 'DemoController@calculation')->name('calculation');
-    Route::get('result', 'DemoController@result1')->name('result');
+    //Route::get('result', 'DemoController@result1')->name('result');
 });
 
 
