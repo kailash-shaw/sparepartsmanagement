@@ -60,6 +60,11 @@
                         Calculation
                     </a>
                 </li>
+                <li class="{{ setActive('formula-explanations') }}{{ setActive('result') }}">
+                    <a href="{{url('formula-explanations')}}"> <i class="icon-grid"> </i>
+                        Formula Explanations
+                    </a>
+                </li>
 
             <!--<li>
                 <a href="#exampledropdownDropdown" aria-expanded="false" data-toggle="collapse">

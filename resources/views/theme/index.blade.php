@@ -278,13 +278,38 @@
     <div class="container">
         <div class="row ">
             <div class="col-lg-12">
-                <h3 class="text-center">Things to Consider for Successful Spare Parts Management</h3>
+                <h3 class="text-center">What is a Spare and why it is
+                    needed?</h3>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
-                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                    aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                    cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                    culpa qui officia deserunt mollit anim id est laborum.
+                    Manufacturing Process comprise complex equipment
+                    with thousands of subassemblies and discrete parts.
+                    Parts and sub assemblies of machines will eventually
+                    require repair and replacement.
+
+                Increased efficiency of production plants requires
+                    minimization of machine downtime. However, we don’t
+                    know which machine part will fail when? Therefore ,
+                    availability of a wide range of spare parts is major factor
+                    for reduction in downtime when a breakdown occurs.</p>
+                <p>
+                    A logical approach to solve the issue of spare parts
+                    availability lies in stocking large quantities of spare parts
+                    for immediate use whenever needed.
+
+
+                    On the other hand stocking is limited by space and cost.
+                    S Therefore designing a system and managing spare part
+                    in an optimal way represents a critical and important task.
+                </p>
+                <hr>
+                <h3 class="text-center"> Five Critical Steps of Spare parts inventory management</h3>
+                <p>
+                    <small>Spare parts inventory management shares many traits with standard inventory management, but requires an extra layer of cost consideration.
+
+                        Whether a maintenance and repair organization (MRO) is internal to a larger business, or providing maintenance services to an external customer, efficient spare parts inventory management plays a critical role in reducing costs and maximizing customer service.
+
+                        For this example, we will look at an internal MRO to a production facility. These five steps collect the information you need for executing effective spare parts inventory management.
+                    </small>
                 </p>
                 <ul class="timeline">
                     <li>
@@ -296,13 +321,13 @@
                         <div class="timeline-panel">
                             <div class="timeline-heading">
                                 <h4>Step One</h4>
-                                <h4 class="subheading">Subtitle</h4>
+                                <h4 class="subheading">Understanding existing (or projected) consumption</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    Because repairs happen due to system failures, rather than as part of a production plan, many logistics professionals overlook consumption predictions.
+
+                                    Depending on the age of the MRO, spare parts consumption can be based on either actual historic consumption, or projected based on equipment manufacturer preventative maintenance recommendations and fleet records of other system owners.
                                 </p>
                             </div>
                         </div>
@@ -317,13 +342,13 @@
                         <div class="timeline-panel">
                             <div class="timeline-heading">
                                 <h4>Step Two</h4>
-                                <h4 class="subheading">Subtitle</h4>
+                                <h4 class="subheading">Calculating system failure costs</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    In-stock levels and the size of your on-site inventory should be directly linked to costs of system failure or “down time”. Every machine in a production facility plays a role.
+
+                                    Some have redundancy, like the multiple fork lifts in a warehouse, while others act as a single point of failure for the whole building, such as an automated full-building outbound sorter.
                                 </p>
                             </div>
                         </div>
@@ -338,13 +363,13 @@
                         <div class="timeline-panel">
                             <div class="timeline-heading">
                                 <h4>Step Three</h4>
-                                <h4 class="subheading">Subtitle</h4>
+                                <h4 class="subheading">Estimate soft cost impact of out-of-stocks</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    It is a picture familiar to many industry professionals: parts hoarded in toolboxes, a spare motor under a desk in the maintenance supervisor’s office, or the "secret stash" closet with thousands of dollars worth of parts.
+
+                                    Reducing inventory dollars on the books as part of spare parts inventory management can lead to an off-books rise in inventory costs. You are guaranteed these behaviors will start when your out-of-stock rate in your frequently requested spare parts inventory reaches 4-5%.
                                 </p>
                             </div>
                         </div>
@@ -358,14 +383,16 @@
                         </div>
                         <div class="timeline-panel">
                             <div class="timeline-heading">
-                                <h4>Step Three</h4>
-                                <h4 class="subheading">Subtitle</h4>
+                                <h4>Step Four</h4>
+                                <h4 class="subheading">Work with vendors for cost-reduction and in-stock improvement</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    In many instances, leveraging vendor relationships will allow you to reduce your overall inventory dollars and keep better in-stocks.
+
+                                    Rather than using your own time and resources to monitor spare parts usage, establish reorder points, and project parts required for preventative maintenance, the manufacturer can often provide you a starting point for your stocking levels.
+
+                                    In the best cases, you can find vendors willing to provide spare parts inventory management on a consignment bases: you pay only for parts consumed.
                                 </p>
                             </div>
                         </div>
@@ -379,14 +406,16 @@
                         </div>
                         <div class="timeline-panel">
                             <div class="timeline-heading">
-                                <h4>Bonus Step</h4>
-                                <h4 class="subheading">Subtitle</h4>
+                                <h4>Step  Four</h4>
+                                <h4 class="subheading">Calculate costs (hard and soft) of expedited orders</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                                    It is sometimes impossible to maintain a spare parts inventory for every contingency. The key is to establish an expedited spare parts ordering process and understand the costs involved. This allows subordinate managers and maintenance person to make good decisions on what to expedite and what to order on standard orders.
+
+                                    These five steps are just the beginning to achieving optimum spare parts inventory management. From these basics, you can measure, evaluate and further stream line your spare parts inventory control processes.
+
+                                    Cost reduction, increased system availability, and improved moral because workers have the tools they need to do their jobs are just some of the benefits you can experience.
                                 </p>
                             </div>
                         </div>
@@ -405,14 +434,17 @@
             <div class="col-12">
                 <!-- Section Heading -->
                 <div class="section-heading text-center">
-                    <h2>OUR SERVICES</h2>
-                    <p>We provide the perfect service for you.</p>
+                    <h2>Basics of Spare parts
+                        management
+
+                    </h2>
+
                 </div>
             </div>
         </div>
 
         <div class="row justify-content-between">
-            <div class="col-12 col-lg-5">
+            <div class="col-12 col-lg-12">
                 <div class="alazea-service-area mb-100">
 
                     <!-- Single Service Area -->
@@ -423,10 +455,15 @@
                         </div>
                         <!-- Content -->
                         <div class="service-content">
-                            <h5>1. Implement a model to manage spare parts inventory and prioritize critical
-                                assets </h5>
-                            <p>Donec mattis erat ac lorem. Vestibulum auctor augue ut enim. Curabitur ornare eleifend
-                                lectus, eget. Maecenas sodales, dui nec condimentum. Nam purus sapien, elementum nec</p>
+                            <h5> Spare parts and services account for 8 percent of the annual gross
+                                domestic product in the United States.
+                                </h5>
+                            <h5>
+                                Spare parts management is the process of planning and aligning service
+                                parts inventories, resources and processes to ensure optimal customer
+                                service and response with minimal risk and cost.
+                            </h5>
+
                         </div>
                     </div>
 
@@ -438,9 +475,12 @@
                         </div>
                         <!-- Content -->
                         <div class="service-content">
-                            <h5>WHY DO GRAPHIC DESIGNERS USE?</h5>
-                            <p>Donec mattis erat ac lorem. Vestibulum auctor augue ut enim. Curabitur ornare eleifend
-                                lectus, eget. Maecenas sodales, dui nec condimentum. Nam purus sapien, elementum nec</p>
+                            <h5>Spare parts management embraces three different kinds of service spare
+                                parts.</h5>
+                            <p>1. First Party Spare parts</p>
+                            <p>2. Second Party Spare parts</p>
+                            <p>3. Third Party Spare parts</p>
+
                         </div>
                     </div>
 
@@ -452,23 +492,43 @@
                         </div>
                         <!-- Content -->
                         <div class="service-content">
-                            <h5>WHY DO GRAPHIC DESIGNERS USE?</h5>
-                            <p>Donec mattis erat ac lorem. Vestibulum auctor augue ut enim. Curabitur ornare eleifend
-                                lectus, eget. Maecenas sodales, dui nec condimentum. Nam purus sapien, elementum nec</p>
+                            <h5>Each type of service part also reflects a different types of
+                                control situation. On this basis service spare parts can
+                                further be subdivided into two main categories:
+                            </h5>
+                            <p>1. Repairable</p>
+                            <p>2. Non repairable or disposables</p>
+
+                        </div>
+                    </div><!-- Single Service Area -->
+                    <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="500ms">
+                        <!-- Icon -->
+                        <div class="service-icon mr-30">
+                            <i class="fa fa-gear fa-4x text-gray" aria-hidden="true"></i>
+                        </div>
+                        <!-- Content -->
+                        <div class="service-content">
+                            <h5>Spare part management is at the heart of any effective
+                                service operation. Service operation depends on the
+                                knowledge about the failure behavior of the system and
+                                the ability to project the demand.
+
+                            </h5>
+
                         </div>
                     </div>
 
                 </div>
             </div>
 
-            <div class="col-12 col-lg-6">
-                <div class="alazea-video-area bg-overlay mb-100">
-                    <img src="{{url('/')}}/theme/img/slider-img/3.jpg" alt="sparepartsmanagement.in">
-                    <a href="" class="video-icon">
-                        <i class="fa fa-play" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
+{{--            <div class="col-12 col-lg-6">--}}
+{{--                <div class="alazea-video-area bg-overlay mb-100">--}}
+{{--                    <img src="{{url('/')}}/theme/img/slider-img/3.jpg" alt="sparepartsmanagement.in">--}}
+{{--                    <a href="" class="video-icon">--}}
+{{--                        <i class="fa fa-play" aria-hidden="true"></i>--}}
+{{--                    </a>--}}
+{{--                </div>--}}
+{{--            </div>--}}
         </div>
     </div>
 </section>
@@ -482,7 +542,7 @@
             <div class="col-12 col-lg-5">
                 <!-- Section Heading -->
                 <div class="section-heading">
-                    <h2>Just-in-Time</h2>
+                    <h2>Mathematical Models</h2>
                     <p>Materials Requirement Planning</p>
                 </div>
                 <p>The materials requirement planning (MRP) inventory management method is sales-forecast dependent,
@@ -535,8 +595,17 @@
                             <div class="single-benefits-area">
                                 <!--<img src="img/core-img/b1.png" alt="sparepartsmanagement.in">-->
                                 <i class="fa fa-address-book fa-4x text-warning" aria-hidden="true"></i>
-                                <h5> How do I calculate the “right amount” of inventory to stock?</h5>
-                                <p>Stocking the right amount of inventory is crucial.</p>
+                                <h5> Economies of Maintenance
+                                </h5>
+                                <p> Cost of Maintenance: Total cost due to failure of an
+                                    equipment will be;
+                                    1. Cost of lost sales
+                                    2. Cost of idle labour both direct and indirect
+                                    3. Cost of delays in downstream process
+                                    4. Cost of scrap, wastage and rejection
+                                    5. Start up cost
+                                    6. Cost of customer dissatisfaction due to delays
+                                </p>
                             </div>
                         </div>
 
@@ -554,9 +623,14 @@
                         <div class="col-12 col-sm-6 wow  fadeInLeftBig" data-wow-delay="500ms">
                             <div class="single-benefits-area">
                                 <i class="fa fa-gear fa-4x text-danger" aria-hidden="true"></i>
-                                <h5>How do I know the reorder point for new inventory?</h5>
-                                <p>Knowing your EOQ lets you know the inventory level you want to maintain, but how do
-                                    you decide when it’s time to place a new order?</p>
+                                <h5>S A good Maintenance Policy ensures
+                                </h5>
+                                <p>1. Expediting the entire maintenance task and eliminating
+                                    delays by applying sound system and methods, adequate
+                                    maintenance facilities, well trained crew etc.
+                                    2. Minimizing breakdowns by installing a suitable preventive
+                                    maintenance system and scheduling maintenance jobs
+                                    during non production shifts</p>
                             </div>
                         </div>
 

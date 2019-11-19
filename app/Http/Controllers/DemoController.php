@@ -254,5 +254,8 @@ class DemoController extends Controller
        // pr($failular_year_assumption,0);
         return $failular_year_assumption;
     }
+    public function formulaDetail(){
+        return view('client.formula_explanation');
+    }
 
 }

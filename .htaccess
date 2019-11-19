@@ -33,7 +33,7 @@ RewriteCond %{SERVER_PORT} 80
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_URI} !^/public/
-    RewriteRule ^('|spare-parts-management|theme|bg-images|css|js|img|assets|vendor|fonts|img|svg|icons-reference)/(.*)$ public/$1/$2 [L,NC]
+    RewriteRule ^('|spare_details|spare-parts-management|theme|bg-images|css|js|img|assets|vendor|fonts|img|svg|icons-reference)/(.*)$ public/$1/$2 [L,NC]
 
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
