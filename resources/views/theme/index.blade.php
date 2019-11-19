@@ -64,7 +64,7 @@
     <!--<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">-->
 
     <style>
-        .single-hero-post .hero-slides-content h2{
+        .single-hero-post .hero-slides-content h2 {
             font-size: 30px;
         }
     </style>
@@ -91,9 +91,9 @@
                         <!-- Top Header Content -->
                         <div class="top-header-meta">
                             <a href="#" data-toggle="tooltip" data-placement="bottom" title="info@gmail.com"><i
-                                        class="fa fa-envelope-o" aria-hidden="true"></i> <span>Email: infodeercreative@gmail.com</span></a>
+                                    class="fa fa-envelope-o" aria-hidden="true"></i> <span>Email: info@sparepartsmanagement.in</span></a>
                             <a href="#" data-toggle="tooltip" data-placement="bottom" title="+1 234 122 122"><i
-                                        class="fa fa-phone" aria-hidden="true"></i> <span>Call Us: +91 9163003899</span></a>
+                                    class="fa fa-phone" aria-hidden="true"></i> <span>Call Us: +91 8319773893</span></a>
                         </div>
 
                         <!-- Top Header Content -->
@@ -139,7 +139,7 @@
                     <a href="index.html" class="nav-brand">
                         <h3 class="text-white-50 logo-font"><span class="text-white">Spare Parts Management</span> -
                             <span
-                                    class="text-success">Mathematical Approach</span></h3>
+                                class="text-success">Mathematical Approach</span></h3>
                         <!--<img src="img/core-img/logo.png" alt="sparepartsmanagement.in">-->
 
                     </a>
@@ -220,14 +220,13 @@
                         <div class="hero-slides-content text-center">
 
 
-                            <h2>What this DATA BASED SCIENTIFIC " <span class="typewrite" data-period="10"
-                                                                        data-type='[ " MATHEMATICAL APPROACH/TECHNIQUE ? " ]'>
+                            <h2>" <span class="typewrite" data-period="20"
+                                        data-type='[ "OPTIMISATION OF SPARE PARTS INVENTORYA DATA BASED MATHEMATICAL APPROACH" ]'>
     <span class="wrap"></span>
 
   </span> "</h2>
-                            <p>Cost of non-availability of that particular spare part based on certai datas, in a
-                                mathematical way using the principle of compound interest, concept of probability.</p>
-                            <div class="welcome-btn-group">
+
+                            <div class="welcome-btn-group" style="margin-top:120px !important;">
                                 <a href="#section1" class="btn alazea-btn mr-30">GET STARTED</a>
                                 <a href="#get-in-touch" class="btn alazea-btn active">CONTACT US</a>
                             </div>
@@ -248,18 +247,13 @@
                         <!-- Post Content -->
                         <div class="hero-slides-content text-center">
 
-                            <h2>What should be the " <span class="typewrite" data-period="10"
-                                                           data-type='[ " OPTIMUM STOKING POLICY/STOCK? " ]'> "
+                            <h2>" <span class="typewrite" data-period="20"
+                                                           data-type='[ " OPTIMISATION OF SPARE PARTS INVENTORYA DATA BASED MATHEMATICAL APPROACH " ]'> "
     <span class="wrap"></span>
 
   </span></h2>
 
-
-                            <p>In order to determine carring cost involed, when less spares are there, than are needed,
-                                we must make some
-                                assumptions about the time when failurs occur. The most natural such assumption is that
-                                they ae equal spaced in time.</p>
-                            <div class="welcome-btn-group">
+                            <div class="welcome-btn-group" style="margin-top:120px !important;">
                                 <a href="#section1" class="btn alazea-btn mr-30">GET STARTED</a>
                                 <a href="#get-in-touch" class="btn alazea-btn active">CONTACT US</a>
                             </div>
@@ -286,7 +280,7 @@
                     Parts and sub assemblies of machines will eventually
                     require repair and replacement.
 
-                Increased efficiency of production plants requires
+                    Increased efficiency of production plants requires
                     minimization of machine downtime. However, we don’t
                     know which machine part will fail when? Therefore ,
                     availability of a wide range of spare parts is major factor
@@ -304,11 +298,15 @@
                 <hr>
                 <h3 class="text-center"> Five Critical Steps of Spare parts inventory management</h3>
                 <p>
-                    <small>Spare parts inventory management shares many traits with standard inventory management, but requires an extra layer of cost consideration.
+                    <small>Spare parts inventory management shares many traits with standard inventory management, but
+                        requires an extra layer of cost consideration.
 
-                        Whether a maintenance and repair organization (MRO) is internal to a larger business, or providing maintenance services to an external customer, efficient spare parts inventory management plays a critical role in reducing costs and maximizing customer service.
+                        Whether a maintenance and repair organization (MRO) is internal to a larger business, or
+                        providing maintenance services to an external customer, efficient spare parts inventory
+                        management plays a critical role in reducing costs and maximizing customer service.
 
-                        For this example, we will look at an internal MRO to a production facility. These five steps collect the information you need for executing effective spare parts inventory management.
+                        For this example, we will look at an internal MRO to a production facility. These five steps
+                        collect the information you need for executing effective spare parts inventory management.
                     </small>
                 </p>
                 <ul class="timeline">
@@ -325,9 +323,12 @@
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    Because repairs happen due to system failures, rather than as part of a production plan, many logistics professionals overlook consumption predictions.
+                                    Because repairs happen due to system failures, rather than as part of a production
+                                    plan, many logistics professionals overlook consumption predictions.
 
-                                    Depending on the age of the MRO, spare parts consumption can be based on either actual historic consumption, or projected based on equipment manufacturer preventative maintenance recommendations and fleet records of other system owners.
+                                    Depending on the age of the MRO, spare parts consumption can be based on either
+                                    actual historic consumption, or projected based on equipment manufacturer
+                                    preventative maintenance recommendations and fleet records of other system owners.
                                 </p>
                             </div>
                         </div>
@@ -346,9 +347,13 @@
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    In-stock levels and the size of your on-site inventory should be directly linked to costs of system failure or “down time”. Every machine in a production facility plays a role.
+                                    In-stock levels and the size of your on-site inventory should be directly linked to
+                                    costs of system failure or “down time”. Every machine in a production facility plays
+                                    a role.
 
-                                    Some have redundancy, like the multiple fork lifts in a warehouse, while others act as a single point of failure for the whole building, such as an automated full-building outbound sorter.
+                                    Some have redundancy, like the multiple fork lifts in a warehouse, while others act
+                                    as a single point of failure for the whole building, such as an automated
+                                    full-building outbound sorter.
                                 </p>
                             </div>
                         </div>
@@ -367,9 +372,14 @@
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    It is a picture familiar to many industry professionals: parts hoarded in toolboxes, a spare motor under a desk in the maintenance supervisor’s office, or the "secret stash" closet with thousands of dollars worth of parts.
+                                    It is a picture familiar to many industry professionals: parts hoarded in toolboxes,
+                                    a spare motor under a desk in the maintenance supervisor’s office, or the "secret
+                                    stash" closet with thousands of dollars worth of parts.
 
-                                    Reducing inventory dollars on the books as part of spare parts inventory management can lead to an off-books rise in inventory costs. You are guaranteed these behaviors will start when your out-of-stock rate in your frequently requested spare parts inventory reaches 4-5%.
+                                    Reducing inventory dollars on the books as part of spare parts inventory management
+                                    can lead to an off-books rise in inventory costs. You are guaranteed these behaviors
+                                    will start when your out-of-stock rate in your frequently requested spare parts
+                                    inventory reaches 4-5%.
                                 </p>
                             </div>
                         </div>
@@ -384,15 +394,20 @@
                         <div class="timeline-panel">
                             <div class="timeline-heading">
                                 <h4>Step Four</h4>
-                                <h4 class="subheading">Work with vendors for cost-reduction and in-stock improvement</h4>
+                                <h4 class="subheading">Work with vendors for cost-reduction and in-stock
+                                    improvement</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    In many instances, leveraging vendor relationships will allow you to reduce your overall inventory dollars and keep better in-stocks.
+                                    In many instances, leveraging vendor relationships will allow you to reduce your
+                                    overall inventory dollars and keep better in-stocks.
 
-                                    Rather than using your own time and resources to monitor spare parts usage, establish reorder points, and project parts required for preventative maintenance, the manufacturer can often provide you a starting point for your stocking levels.
+                                    Rather than using your own time and resources to monitor spare parts usage,
+                                    establish reorder points, and project parts required for preventative maintenance,
+                                    the manufacturer can often provide you a starting point for your stocking levels.
 
-                                    In the best cases, you can find vendors willing to provide spare parts inventory management on a consignment bases: you pay only for parts consumed.
+                                    In the best cases, you can find vendors willing to provide spare parts inventory
+                                    management on a consignment bases: you pay only for parts consumed.
                                 </p>
                             </div>
                         </div>
@@ -406,16 +421,24 @@
                         </div>
                         <div class="timeline-panel">
                             <div class="timeline-heading">
-                                <h4>Step  Four</h4>
+                                <h4>Step Four</h4>
                                 <h4 class="subheading">Calculate costs (hard and soft) of expedited orders</h4>
                             </div>
                             <div class="timeline-body">
                                 <p class="text-muted">
-                                    It is sometimes impossible to maintain a spare parts inventory for every contingency. The key is to establish an expedited spare parts ordering process and understand the costs involved. This allows subordinate managers and maintenance person to make good decisions on what to expedite and what to order on standard orders.
+                                    It is sometimes impossible to maintain a spare parts inventory for every
+                                    contingency. The key is to establish an expedited spare parts ordering process and
+                                    understand the costs involved. This allows subordinate managers and maintenance
+                                    person to make good decisions on what to expedite and what to order on standard
+                                    orders.
 
-                                    These five steps are just the beginning to achieving optimum spare parts inventory management. From these basics, you can measure, evaluate and further stream line your spare parts inventory control processes.
+                                    These five steps are just the beginning to achieving optimum spare parts inventory
+                                    management. From these basics, you can measure, evaluate and further stream line
+                                    your spare parts inventory control processes.
 
-                                    Cost reduction, increased system availability, and improved moral because workers have the tools they need to do their jobs are just some of the benefits you can experience.
+                                    Cost reduction, increased system availability, and improved moral because workers
+                                    have the tools they need to do their jobs are just some of the benefits you can
+                                    experience.
                                 </p>
                             </div>
                         </div>
@@ -434,10 +457,7 @@
             <div class="col-12">
                 <!-- Section Heading -->
                 <div class="section-heading text-center">
-                    <h2>Basics of Spare parts
-                        management
-
-                    </h2>
+                    <h2>Basics of Spare parts management</h2>
 
                 </div>
             </div>
@@ -451,13 +471,13 @@
                     <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="100ms">
                         <!-- Icon -->
                         <div class="service-icon mr-30">
-                            <i class="fa fa-android fa-4x text-info" aria-hidden="true"></i>
+                            <i class="fa fa-gear fa-4x text-info" aria-hidden="true"></i>
                         </div>
                         <!-- Content -->
                         <div class="service-content">
                             <h5> Spare parts and services account for 8 percent of the annual gross
                                 domestic product in the United States.
-                                </h5>
+                            </h5>
                             <h5>
                                 Spare parts management is the process of planning and aligning service
                                 parts inventories, resources and processes to ensure optimal customer
@@ -471,7 +491,7 @@
                     <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="300ms">
                         <!-- Icon -->
                         <div class="service-icon mr-30">
-                            <i class="fa fa-database fa-4x text-warning" aria-hidden="true"></i>
+                            <i class="fa fa-gear fa-4x text-warning" aria-hidden="true"></i>
                         </div>
                         <!-- Content -->
                         <div class="service-content">
@@ -488,7 +508,7 @@
                     <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="500ms">
                         <!-- Icon -->
                         <div class="service-icon mr-30">
-                            <i class="fa fa-gear fa-4x text-gray" aria-hidden="true"></i>
+                            <i class="fa fa-gear fa-4x text-success" aria-hidden="true"></i>
                         </div>
                         <!-- Content -->
                         <div class="service-content">
@@ -504,7 +524,7 @@
                     <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="500ms">
                         <!-- Icon -->
                         <div class="service-icon mr-30">
-                            <i class="fa fa-gear fa-4x text-gray" aria-hidden="true"></i>
+                            <i class="fa fa-gear fa-4x text-danger" aria-hidden="true"></i>
                         </div>
                         <!-- Content -->
                         <div class="service-content">
@@ -521,14 +541,14 @@
                 </div>
             </div>
 
-{{--            <div class="col-12 col-lg-6">--}}
-{{--                <div class="alazea-video-area bg-overlay mb-100">--}}
-{{--                    <img src="{{url('/')}}/theme/img/slider-img/3.jpg" alt="sparepartsmanagement.in">--}}
-{{--                    <a href="" class="video-icon">--}}
-{{--                        <i class="fa fa-play" aria-hidden="true"></i>--}}
-{{--                    </a>--}}
-{{--                </div>--}}
-{{--            </div>--}}
+            {{--            <div class="col-12 col-lg-6">--}}
+            {{--                <div class="alazea-video-area bg-overlay mb-100">--}}
+            {{--                    <img src="{{url('/')}}/theme/img/slider-img/3.jpg" alt="sparepartsmanagement.in">--}}
+            {{--                    <a href="" class="video-icon">--}}
+            {{--                        <i class="fa fa-play" aria-hidden="true"></i>--}}
+            {{--                    </a>--}}
+            {{--                </div>--}}
+            {{--            </div>--}}
         </div>
     </div>
 </section>
@@ -539,109 +559,142 @@
 <section class="about-us-area section-padding-100-0">
     <div class="container">
         <div class="row justify-content-between">
-            <div class="col-12 col-lg-5">
+            <div class="col-12 col-lg-12 text-center">
                 <!-- Section Heading -->
                 <div class="section-heading">
-                    <h2>Mathematical Models</h2>
-                    <p>Materials Requirement Planning</p>
-                </div>
-                <p>The materials requirement planning (MRP) inventory management method is sales-forecast dependent,
-                    meaning that manufacturers must have accurate sales records to enable accurate planning of inventory
-                    needs and to communicate those needs with materials suppliers in a timely manner.</p>
-
-                <!-- Progress Bar Content Area -->
-                <div class="alazea-progress-bar mb-50">
-                    <!-- Single Progress Bar -->
-                    <div class="single_progress_bar">
-                        <p>Operating Strategy</p>
-                        <div id="bar1" class="barfiller">
-                            <div class="tipWrap">
-                                <span class="tip"></span>
-                            </div>
-                            <span class="fill" data-percentage="80"></span>
-                        </div>
-                    </div>
-
-                    <!-- Single Progress Bar -->
-                    <div class="single_progress_bar">
-                        <p>Source of Stockout</p>
-                        <div id="bar2" class="barfiller">
-                            <div class="tipWrap">
-                                <span class="tip"></span>
-                            </div>
-                            <span class="fill" data-percentage="70"></span>
-                        </div>
-                    </div>
-
-                    <!-- Single Progress Bar -->
-                    <div class="single_progress_bar">
-                        <p>Inventory Control</p>
-                        <div id="bar3" class="barfiller">
-                            <div class="tipWrap">
-                                <span class="tip"></span>
-                            </div>
-                            <span class="fill" data-percentage="85"></span>
-                        </div>
-                    </div>
+                    <h2>
+                        OPTIMISATION OF SPARE PARTS INVENTORY A DATA BASED MATHEMATICAL APPROACH
+                    </h2>
 
                 </div>
+                <p>In any industry, weather production or process in nature, requirement / failure pattern of spare
+                    parts is found most un-predictable.
+
+                    Because of this, the general tendency of production / operation and maintenance wing of the
+                    industries, is to hold / recommend need of spare parts, in excess to ensure availability at every
+                    point of time to minimize machine down time and thereby loss of production.
+
+                    As a result of this “RANDOM APPROACH” it is experienced that, the share of “Spare Parts Inventory
+                    Percentage” is lion in most Inventory Scenario of any industry weather production or process in
+                    nature.
+
+                    To meet demand / challenge / changes of the market and improve performance level, modernization and
+                    modification of plant and machinery become must in most industries. Same forces a huge percentage of
+                    spare parts inventory so built-up through “RANDOM APPROACH” to be slow / non-moving and obsolete
+                    even with a little or no salvage value.
+
+                </p>
+                <p>
+                    <strong> It locks-up working capital which is practically scarce in nature.
+
+                        To arrest this trend of growth of locked-up working capital, time has compelled to think of
+                        “DATA BASED SCIENTIFIC / MATHEMATICAL APPROACH” replacing the “RANDOM APPROACH” for management
+                        of spare parts inventory.
+                    </strong>
+                </p>
+
+
             </div>
 
-            <div class="col-12 col-lg-6">
+            <div class="col-12 col-lg-12 pt-lg-5">
                 <div class="alazea-benefits-area">
                     <div class="row">
                         <!-- Single Benefits Area -->
                         <div class="col-12 col-sm-6 wow fadeInLeftBig" data-wow-delay="500ms">
                             <div class="single-benefits-area">
                                 <!--<img src="img/core-img/b1.png" alt="sparepartsmanagement.in">-->
-                                <i class="fa fa-address-book fa-4x text-warning" aria-hidden="true"></i>
-                                <h5> Economies of Maintenance
+{{--                                <i class="fa fa-asterisk fa-4x text-warning" aria-hidden="true"></i>--}}
+                                <h5> 1. This novel, unique, flexible mathematical tool is the means of
+                                    ensuring/calculating optimal utilisation of working capital for spare parts
+                                    inventory keeping pace with changes in conditions affecting the same instantly as
+                                    and when required.
                                 </h5>
-                                <p> Cost of Maintenance: Total cost due to failure of an
-                                    equipment will be;
-                                    1. Cost of lost sales
-                                    2. Cost of idle labour both direct and indirect
-                                    3. Cost of delays in downstream process
-                                    4. Cost of scrap, wastage and rejection
-                                    5. Start up cost
-                                    6. Cost of customer dissatisfaction due to delays
-                                </p>
                             </div>
                         </div>
 
                         <!-- Single Benefits Area -->
                         <div class="col-12 col-sm-6 wow fadeInRightBig" data-wow-delay="500ms">
                             <div class="single-benefits-area">
-                                <i class="fa fa-database fa-4x text-info" aria-hidden="true"></i>
-                                <h5>How do I determine the “right price” for my inventory?</h5>
-                                <p>You don’t want to pay more for your products than you have to, but lower prices
-                                    aren’t always better.</p>
+{{--                                <i class="fa fa-asterisk fa-4x text-info" aria-hidden="true"></i>--}}
+                                <h5>
+                                    2. It is a tool that further strengthen centralized/corporate control towards
+                                    optimal utilization of working capital by optimising spare parts inventory.
+
+                                </h5>
+
                             </div>
                         </div>
 
                         <!-- Single Benefits Area -->
                         <div class="col-12 col-sm-6 wow  fadeInLeftBig" data-wow-delay="500ms">
                             <div class="single-benefits-area">
-                                <i class="fa fa-gear fa-4x text-danger" aria-hidden="true"></i>
-                                <h5>S A good Maintenance Policy ensures
+{{--                                <i class="fa fa-asterisk fa-4x text-danger" aria-hidden="true"></i>--}}
+                                <h5>
+                                    3. A soft version of this tool/calculation developed in website may be accessible to
+                                    any one sitting anywhere at any point of time for needful consideration and
+                                    decision.
+
                                 </h5>
-                                <p>1. Expediting the entire maintenance task and eliminating
-                                    delays by applying sound system and methods, adequate
-                                    maintenance facilities, well trained crew etc.
-                                    2. Minimizing breakdowns by installing a suitable preventive
-                                    maintenance system and scheduling maintenance jobs
-                                    during non production shifts</p>
                             </div>
                         </div>
 
                         <!-- Single Benefits Area -->
                         <div class="col-12 col-sm-6 wow fadeInRightBig" data-wow-delay="500ms">
                             <div class="single-benefits-area">
-                                <i class="fa fa-search fa-4x text-dark" aria-hidden="true"></i>
-                                <h5>How do I figure out the right place to sell and distribute my inventory?</h5>
-                                <p>Do you sell on multiple channels? If you do, ensuring you’ve got the right amount of
-                                    products in the right place is probably a challenge you face constantly.</p>
+{{--                                <i class="fa fa-asterisk fa-4x text-dark" aria-hidden="true"></i>--}}
+                                <h5>
+
+                                    4. Since it may be operated by anybody without any special training so it is found
+                                    operational cost effective.
+
+                                </h5>
                             </div>
+                        </div>
+
+                        <!-- Single Benefits Area -->
+                        <div class="col-12 col-sm-6 wow fadeInRightBig" data-wow-delay="500ms">
+                            <div class="single-benefits-area">
+{{--                                <i class="fa fa-asterisk fa-4x text-dark" aria-hidden="true"></i>--}}
+                                <h5>
+
+                                    5. It down sizes the need of involving more expert personnel in deciding the optimal
+                                    stock quantity of spare parts.
+
+                                </h5>
+                            </div>
+                        </div>
+                        <!-- Single Benefits Area -->
+                        <div class="col-12 col-sm-6 wow fadeInRightBig" data-wow-delay="500ms">
+                            <div class="single-benefits-area">
+{{--                                <i class="fa fa-asterisk fa-4x text-dark" aria-hidden="true"></i>--}}
+                                <h5>
+
+                                    6. Since it does not require any change in or replacement of material management
+                                    module or practice in vogue of any industry or establishment so its
+                                    implementation/adoption is cost effective to a great extent.
+                                </h5>
+                            </div>
+                        </div>
+                        <!-- Single Benefits Area -->
+                        <div class="col-12 col-sm-6 wow fadeInRightBig" data-wow-delay="500ms">
+                            <div class="single-benefits-area">
+{{--                                <i class="fa fa-asterisk fa-4x text-dark" aria-hidden="true"></i>--}}
+                                <h5>
+
+                                    7. Where, in the industries or establishments, these common data are available with
+                                    prevailing material management practice, there additional burden/load of work for
+                                    adoption/implementation of this data based mathematical approach will be
+                                    minimal. </h5>
+                            </div>
+                        </div>
+                        <!-- Single Benefits Area -->
+                        <div class="col-12 col-sm-6 wow fadeInRightBig" data-wow-delay="500ms">
+                            <div class="single-benefits-area">
+{{--                                <i class="fa fa-asterisk fa-4x text-dark" aria-hidden="true"></i>--}}
+                                <h5>
+
+                                    8. A most cost effective and user friendly mathematical approach to derive optimum
+                                    stock of spare parts.</div>
                         </div>
                     </div>
                 </div>
@@ -660,101 +713,101 @@
 <!-- ##### About Area End ##### -->
 
 <!-- ##### Testimonial Area Start ##### -->
-<section class="testimonial-area section-padding-100">
-    <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <div class="testimonials-slides owl-carousel">
+{{--<section class="testimonial-area section-padding-100">--}}
+{{--    <div class="container">--}}
+{{--        <div class="row">--}}
+{{--            <div class="col-12">--}}
+{{--                <div class="testimonials-slides owl-carousel">--}}
 
-                    <!-- Single Testimonial Slide -->
-                    <div class="single-testimonial-slide">
-                        <div class="row align-items-center">
-                            <div class="col-12 col-md-6">
-                                <div class="testimonial-thumb">
-                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"
-                                         alt="sparepartsmanagement.in">
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <div class="testimonial-content">
-                                    <!-- Section Heading -->
-                                    <div class="section-heading">
-                                        <h2>TESTIMONIAL</h2>
-                                        <p>Some kind words from clients</p>
-                                    </div>
-                                    <p>“Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>
-                                    <div class="testimonial-author-info">
-                                        <h6>Mr. Kailash Shaw</h6>
-                                        <p>Web Developer</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+{{--                    <!-- Single Testimonial Slide -->--}}
+{{--                    <div class="single-testimonial-slide">--}}
+{{--                        <div class="row align-items-center">--}}
+{{--                            <div class="col-12 col-md-6">--}}
+{{--                                <div class="testimonial-thumb">--}}
+{{--                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"--}}
+{{--                                         alt="sparepartsmanagement.in">--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
+{{--                            <div class="col-12 col-md-6">--}}
+{{--                                <div class="testimonial-content">--}}
+{{--                                    <!-- Section Heading -->--}}
+{{--                                    <div class="section-heading">--}}
+{{--                                        <h2>TESTIMONIAL</h2>--}}
+{{--                                        <p>Some kind words from clients</p>--}}
+{{--                                    </div>--}}
+{{--                                    <p>“Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu--}}
+{{--                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in--}}
+{{--                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>--}}
+{{--                                    <div class="testimonial-author-info">--}}
+{{--                                        <h6>Mr. Kailash Shaw</h6>--}}
+{{--                                        <p>Web Developer</p>--}}
+{{--                                    </div>--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
+{{--                        </div>--}}
+{{--                    </div>--}}
 
-                    <!-- Single Testimonial Slide -->
-                    <div class="single-testimonial-slide">
-                        <div class="row align-items-center">
-                            <div class="col-12 col-md-6">
-                                <div class="testimonial-thumb">
-                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"
-                                         alt="sparepartsmanagement.in">
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <div class="testimonial-content">
-                                    <!-- Section Heading -->
-                                    <div class="section-heading">
-                                        <h2>TESTIMONIAL</h2>
-                                        <p>Some kind words from clients</p>
-                                    </div>
-                                    <p>“ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>
-                                    <div class="testimonial-author-info">
-                                        <h6>Mr. Kailash Shaw</h6>
-                                        <p>Wev Developer</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+{{--                    <!-- Single Testimonial Slide -->--}}
+{{--                    <div class="single-testimonial-slide">--}}
+{{--                        <div class="row align-items-center">--}}
+{{--                            <div class="col-12 col-md-6">--}}
+{{--                                <div class="testimonial-thumb">--}}
+{{--                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"--}}
+{{--                                         alt="sparepartsmanagement.in">--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
+{{--                            <div class="col-12 col-md-6">--}}
+{{--                                <div class="testimonial-content">--}}
+{{--                                    <!-- Section Heading -->--}}
+{{--                                    <div class="section-heading">--}}
+{{--                                        <h2>TESTIMONIAL</h2>--}}
+{{--                                        <p>Some kind words from clients</p>--}}
+{{--                                    </div>--}}
+{{--                                    <p>“ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu--}}
+{{--                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in--}}
+{{--                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>--}}
+{{--                                    <div class="testimonial-author-info">--}}
+{{--                                        <h6>Mr. Kailash Shaw</h6>--}}
+{{--                                        <p>Wev Developer</p>--}}
+{{--                                    </div>--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
+{{--                        </div>--}}
+{{--                    </div>--}}
 
-                    <!-- Single Testimonial Slide -->
-                    <div class="single-testimonial-slide">
-                        <div class="row align-items-center">
-                            <div class="col-12 col-md-6">
-                                <div class="testimonial-thumb">
-                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"
-                                         alt="sparepartsmanagement.in">
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <div class="testimonial-content">
-                                    <!-- Section Heading -->
-                                    <div class="section-heading">
-                                        <h2>TESTIMONIAL</h2>
-                                        <p>Some kind words from clients</p>
-                                    </div>
-                                    <p>“Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>
-                                    <div class="testimonial-author-info">
-                                        <h6>Mr. Kailash Shaw</h6>
-                                        <p>Web Developer</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+{{--                    <!-- Single Testimonial Slide -->--}}
+{{--                    <div class="single-testimonial-slide">--}}
+{{--                        <div class="row align-items-center">--}}
+{{--                            <div class="col-12 col-md-6">--}}
+{{--                                <div class="testimonial-thumb">--}}
+{{--                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"--}}
+{{--                                         alt="sparepartsmanagement.in">--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
+{{--                            <div class="col-12 col-md-6">--}}
+{{--                                <div class="testimonial-content">--}}
+{{--                                    <!-- Section Heading -->--}}
+{{--                                    <div class="section-heading">--}}
+{{--                                        <h2>TESTIMONIAL</h2>--}}
+{{--                                        <p>Some kind words from clients</p>--}}
+{{--                                    </div>--}}
+{{--                                    <p>“Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu--}}
+{{--                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in--}}
+{{--                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>--}}
+{{--                                    <div class="testimonial-author-info">--}}
+{{--                                        <h6>Mr. Kailash Shaw</h6>--}}
+{{--                                        <p>Web Developer</p>--}}
+{{--                                    </div>--}}
+{{--                                </div>--}}
+{{--                            </div>--}}
+{{--                        </div>--}}
+{{--                    </div>--}}
 
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+{{--                </div>--}}
+{{--            </div>--}}
+{{--        </div>--}}
+{{--    </div>--}}
+{{--</section>--}}
 <!-- ##### Testimonial Area End ##### -->
 
 <!-- ##### Contact Area Start ##### -->
@@ -822,29 +875,29 @@
             <div class="row">
 
                 <!-- Single Footer Widget -->
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="single-footer-widget">
-                        <div class="footer-logo mb-30">
-                            <a href="#">
-                                <!--<img src="img/core-img/logo.png" alt="sparepartsmanagement.in">-->
+            {{--                <div class="col-12 col-sm-6 col-lg-3">--}}
+            {{--                    <div class="single-footer-widget">--}}
+            {{--                        <div class="footer-logo mb-30">--}}
+            {{--                            <a href="#">--}}
+            {{--                                <!--<img src="img/core-img/logo.png" alt="sparepartsmanagement.in">-->--}}
 
-                                <h5 class="text-white-50"><span class="text-white">Spare Parts Management</span> - <span
-                                            class="text-success">Mathematical Approach</span></h5>
+            {{--                                <h5 class="text-white-50"><span class="text-white">Spare Parts Management</span> - <span--}}
+            {{--                                            class="text-success">Mathematical Approach</span></h5>--}}
 
-                            </a>
-                        </div>
-                        <p>Lorem ipsum dolor sit samet, consectetur adipiscing elit. India situs atione mantor</p>
-                        <div class="social-info">
-                            <a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                            <a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                            <a href="#"><i class="fa fa-google-plus" aria-hidden="true"></i></a>
-                            <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
-                            <a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </div>
+            {{--                            </a>--}}
+            {{--                        </div>--}}
+            {{--                        <p>Lorem ipsum dolor sit samet, consectetur adipiscing elit. India situs atione mantor</p>--}}
+            {{--                        <div class="social-info">--}}
+            {{--                            <a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>--}}
+            {{--                            <a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a>--}}
+            {{--                            <a href="#"><i class="fa fa-google-plus" aria-hidden="true"></i></a>--}}
+            {{--                            <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>--}}
+            {{--                            <a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a>--}}
+            {{--                        </div>--}}
+            {{--                    </div>--}}
+            {{--                </div>--}}
 
-                <!-- Single Footer Widget -->
+            <!-- Single Footer Widget -->
                 <div class="col-12 col-sm-6 col-lg-6">
                     <div class="single-footer-widget">
                         <div class="widget-title">
@@ -854,8 +907,9 @@
 
                             <!-- Google Maps -->
                             <div class="map-area mb-100">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.5230586973335!2d88.34546291495869!3d22.522070885208805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a027736a82f4f2f%3A0xcec4db26bfc16ce8!2s51%2C+1A%2C+Satish+Mukherjee+Rd%2C+Manoharpukur%2C+Kalighat%2C+Kolkata%2C+West+Bengal+700026!5e0!3m2!1sen!2sin!4v1546367383830"
-                                        style="height:150px; width: 100%; border:0;" allowfullscreen></iframe>
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.5230586973335!2d88.34546291495869!3d22.522070885208805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a027736a82f4f2f%3A0xcec4db26bfc16ce8!2s51%2C+1A%2C+Satish+Mukherjee+Rd%2C+Manoharpukur%2C+Kalighat%2C+Kolkata%2C+West+Bengal+700026!5e0!3m2!1sen!2sin!4v1546367383830"
+                                    style="height:150px; width: 100%; border:0;" allowfullscreen></iframe>
                             </div>
 
                         </nav>
@@ -865,17 +919,17 @@
                 <!-- Single Footer Widget -->
 
                 <!-- Single Footer Widget -->
-                <div class="col-12 col-sm-6 col-lg-3">
+                <div class="col-12 col-sm-6 col-lg-4 offset-1">
                     <div class="single-footer-widget">
                         <div class="widget-title">
                             <h5>CONTACT</h5>
                         </div>
 
                         <div class="contact-information">
-                            <p><span>Address:</span> 51/1a, Satish Mukherjee Road, Kolkata West Bengal, India</p>
-                            <p><span>Phone:</span> +91 9163003896</p>
+                            <p><span>Address:</span> kolkata west bengal </p>
+                            <p><span>Phone:</span> +91 8319773893</p>
                             <p><span>Email:</span> info@sparepartsmanagment.in</p>
-                            <p><span>Working hours:</span> Mon - Sat: 8 AM to 9 PM</p>
+{{--                            <p><span>Working hours:</span> Mon - Sat: 8 AM to 9 PM</p>--}}
 
                         </div>
                     </div>
