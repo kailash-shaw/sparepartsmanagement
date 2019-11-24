@@ -20,7 +20,7 @@ Route::get('authenticate', function () {
 
 Route::prefix('admin')->group(function () {
 
-    Route::middleware(['auth'])->group(function () {
+    Route::middleware(['auth','timeout'])->group(function () {
 
         Route::get('/dashboard', 'DashboardController@index');
 
