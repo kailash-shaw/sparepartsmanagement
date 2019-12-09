@@ -20,7 +20,7 @@ $inventory_carrying_cost_rate = Session()->has('inventory_carrying_cost_rate') ?
 
     @include('layout.global-css')
 
-    {{-- @include('layout.header-css') --}}
+    @include('layout.header-css')
 
     {{-- @include('layout.header-js') --}}
 
